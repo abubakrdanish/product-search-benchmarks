@@ -1,0 +1,15 @@
+# raw data and anything derived at row level: never committed, never redistributed
+data/
+runs/
+indexes/
+*.parquet
+*.jsonl
+*.jsonl.gz
+*.npy
+*.faiss
+.venv/
+__pycache__/
+.pytest_cache/
+commit_plan.sh
+.DS_Store
+tools/

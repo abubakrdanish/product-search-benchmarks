@@ -1,0 +1,63 @@
+R-train sample: 39564859 searches, 13373077 distinct normalised terms, 634911 distinct tokens
+brand lexicon: 8215 entries
+TREC23-judged                      n=   186  material=7
+TREC23-all                         n=   926  material=7
+TREC24-judged                      n=    80  material=4
+TREC24-all                         n=   117  material=5
+ESCI-small                         n= 29844  material=4
+ESCI-large                         n= 97345  material=2
+WANDS                              n=   480  material=4
+TREC23-all-noASIN                  n=   769  material=7
+ESCI-small:behavioral              n=   762  material=5
+ESCI-small:negations               n=  2318  material=5
+ESCI-small:nlqec                   n=    99  material=5
+ESCI-small:other                   n= 24107  material=3
+ESCI-small:parse_pattern           n=  2558  material=6
+R-train-rows (search-weighted, 200k draw) material=2
+R-unique (distinct terms, 200k draw) material=4
+{
+ "TREC23-judged": {
+  "n_material": 7,
+  "close": false,
+  "material_dims": [
+   "words",
+   "chars",
+   "brand",
+   "model",
+   "any_attribute",
+   "head",
+   "exact_overlap"
+  ]
+ },
+ "TREC24-judged": {
+  "n_material": 4,
+  "close": false,
+  "material_dims": [
+   "words",
+   "chars",
+   "head",
+   "exact_overlap"
+  ]
+ },
+ "ESCI-small": {
+  "n_material": 4,
+  "close": false,
+  "material_dims": [
+   "words",
+   "chars",
+   "head",
+   "exact_overlap"
+  ]
+ },
+ "WANDS": {
+  "n_material": 4,
+  "close": false,
+  "material_dims": [
+   "brand",
+   "any_attribute",
+   "head",
+   "exact_overlap"
+  ]
+ },
+ "verdict": "PROCEED: at least one gate set is not CLOSE"
+}

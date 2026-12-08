@@ -1,0 +1,521 @@
+{
+ "written_utc": "2026-12-08T06:37:45Z",
+ "checks": [
+  {
+   "source": "TREC",
+   "item": "corpus products (corpus-simple.jsonl.gz)",
+   "observed": 1118658,
+   "stated": 1661907,
+   "stated_where": "TREC 2023 overview, arXiv:2311.07861v2, Table 1 / section 2 (1,661,907 is the top of the all-locale id space; the released corpus is US-only, per the build notebook)",
+   "status": "DIFFERS"
+  },
+  {
+   "source": "TREC",
+   "item": "corpus products, brief's figure",
+   "observed": 1118658,
+   "stated": 1800000,
+   "stated_where": "project brief ('1.8M'; ESCI all-locale products are 1,802,772)",
+   "status": "DIFFERS"
+  },
+  {
+   "source": "TREC",
+   "item": "corpus.jsonl.gz products (same docids as simple)",
+   "observed": 1118658,
+   "stated": 1118658,
+   "stated_where": "consistency",
+   "status": "MATCH"
+  },
+  {
+   "source": "TREC",
+   "item": "corpus.jsonl.gz docids == corpus-simple docids",
+   "observed": true,
+   "stated": true,
+   "stated_where": "consistency",
+   "status": "MATCH"
+  },
+  {
+   "source": "TREC",
+   "item": "unique docids",
+   "observed": 1118658,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "products with empty title",
+   "observed": 38554,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "trecid2asin entries",
+   "observed": 1661908,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 test queries",
+   "observed": 926,
+   "stated": 926,
+   "stated_where": "TREC 2023 overview, arXiv:2311.07861v2, Table 1 / section 2",
+   "status": "MATCH"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 judged topics in qrels file",
+   "observed": 186,
+   "stated": 182,
+   "stated_where": "TREC 2023 overview, arXiv:2311.07861v2, Table 1 / section 2 ('182 evaluated'; text also says 186)",
+   "status": "DIFFERS"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 judged topics, paper's other figure",
+   "observed": 186,
+   "stated": 186,
+   "stated_where": "TREC 2023 overview, arXiv:2311.07861v2, Table 1 / section 2 ('judged test set of 186 queries')",
+   "status": "MATCH"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 judgments",
+   "observed": 115490,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 judged topics absent from the query file",
+   "observed": 0,
+   "stated": 0,
+   "stated_where": "consistency",
+   "status": "MATCH"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 topics with no grade>=2 product",
+   "observed": 8,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 queries that are a bare ASIN (B0 + 8 chars)",
+   "observed": 157,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 judged queries that are a bare ASIN",
+   "observed": 0,
+   "stated": 0,
+   "stated_where": "",
+   "status": "MATCH"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 judged docids not in corpus",
+   "observed": 107,
+   "stated": 0,
+   "stated_where": "consistency",
+   "status": "DIFFERS"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 runs pooled",
+   "observed": null,
+   "stated": 62,
+   "stated_where": "TREC 2023 overview, arXiv:2311.07861v2, Table 1 / section 2 (Table 2; text says 39 or 49 of them were baselines); not checkable from released files",
+   "status": "NOT VERIFIED"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 judgments on products outside the corpus, by grade",
+   "observed": {
+    "0": 109
+   },
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 judgments of grade >= 1 outside the corpus",
+   "observed": 0,
+   "stated": 0,
+   "stated_where": "consistency",
+   "status": "MATCH"
+  },
+  {
+   "source": "TREC",
+   "item": "2024 judgments on products outside the corpus, by grade",
+   "observed": {
+    "-1": 2,
+    "0": 229
+   },
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "2024 judgments of grade >= 1 outside the corpus",
+   "observed": 0,
+   "stated": 0,
+   "stated_where": "consistency",
+   "status": "MATCH"
+  },
+  {
+   "source": "TREC",
+   "item": "2024 test queries",
+   "observed": 117,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "2024 judged topics",
+   "observed": 80,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "2024 judgments",
+   "observed": 33020,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "2024 judgments with grade -1",
+   "observed": 641,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "2024 judged topics absent from the query file",
+   "observed": 0,
+   "stated": 0,
+   "stated_where": "consistency",
+   "status": "MATCH"
+  },
+  {
+   "source": "TREC",
+   "item": "2024 judged docids not in corpus",
+   "observed": 226,
+   "stated": 0,
+   "stated_where": "consistency",
+   "status": "DIFFERS"
+  },
+  {
+   "source": "TREC",
+   "item": "2023 grade histogram",
+   "observed": {
+    "0": 102640,
+    "1": 8873,
+    "2": 2538,
+    "3": 1439
+   },
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "2024 grade histogram",
+   "observed": {
+    "-1": 641,
+    "0": 14504,
+    "1": 8603,
+    "2": 5875,
+    "3": 3397
+   },
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "judged per topic 2023 (median)",
+   "observed": 608.0,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "TREC",
+   "item": "judged per topic 2024 (median)",
+   "observed": 382.0,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "ESCI",
+   "item": "example rows, all locales",
+   "observed": 2621288,
+   "stated": 2621738,
+   "stated_where": "ESCI paper, arXiv:2206.06588v1, Table 1 (large version, overall)",
+   "status": "DIFFERS"
+  },
+  {
+   "source": "ESCI",
+   "item": "unique queries, all locales",
+   "observed": 130652,
+   "stated": 130652,
+   "stated_where": "ESCI paper, arXiv:2206.06588v1, Table 1",
+   "status": "MATCH"
+  },
+  {
+   "source": "ESCI",
+   "item": "US example rows (judgments)",
+   "observed": 1818825,
+   "stated": 1819105,
+   "stated_where": "ESCI paper, arXiv:2206.06588v1, Table 1",
+   "status": "DIFFERS"
+  },
+  {
+   "source": "ESCI",
+   "item": "US unique queries",
+   "observed": 97345,
+   "stated": 97345,
+   "stated_where": "ESCI paper, arXiv:2206.06588v1, Table 1",
+   "status": "MATCH"
+  },
+  {
+   "source": "ESCI",
+   "item": "US judgments per query, mean",
+   "observed": 18.7,
+   "stated": 18.7,
+   "stated_where": "ESCI paper, arXiv:2206.06588v1, Table 1",
+   "status": "MATCH"
+  },
+  {
+   "source": "ESCI",
+   "item": "US judgments per query, median",
+   "observed": 16.0,
+   "stated": 16,
+   "stated_where": "project brief ('median 16')",
+   "status": "MATCH"
+  },
+  {
+   "source": "ESCI",
+   "item": "US small-version rows",
+   "observed": 601354,
+   "stated": 601462,
+   "stated_where": "ESCI paper, arXiv:2206.06588v1, Table 1",
+   "status": "DIFFERS"
+  },
+  {
+   "source": "ESCI",
+   "item": "US small-version queries",
+   "observed": 29844,
+   "stated": 29844,
+   "stated_where": "ESCI paper, arXiv:2206.06588v1, Table 1",
+   "status": "MATCH"
+  },
+  {
+   "source": "ESCI",
+   "item": "US judged distinct products (large version)",
+   "observed": 1215851,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "ESCI",
+   "item": "US judged distinct products, small version",
+   "observed": 482105,
+   "stated": 482105,
+   "stated_where": "project brief ('482,105-product catalogue')",
+   "status": "MATCH"
+  },
+  {
+   "source": "ESCI",
+   "item": "US small-version judgments per query, median",
+   "observed": 16.0,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "ESCI",
+   "item": "products judged, all locales (large)",
+   "observed": 1802772,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "ESCI",
+   "item": "US products in products file",
+   "observed": 1215854,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "ESCI",
+   "item": "products file rows, all locales",
+   "observed": 1814924,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "ESCI",
+   "item": "US label histogram",
+   "observed": {
+    "I": 161905,
+    "E": 1247558,
+    "S": 369313,
+    "C": 40049
+   },
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "ESCI",
+   "item": "US split histogram (large)",
+   "observed": {
+    "train": 1393063,
+    "test": 425762
+   },
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "WANDS",
+   "item": "products",
+   "observed": 42994,
+   "stated": 42994,
+   "stated_where": "WANDS README, 'Key features'",
+   "status": "MATCH"
+  },
+  {
+   "source": "WANDS",
+   "item": "queries",
+   "observed": 480,
+   "stated": 480,
+   "stated_where": "WANDS README, 'Key features'",
+   "status": "MATCH"
+  },
+  {
+   "source": "WANDS",
+   "item": "judgments",
+   "observed": 233448,
+   "stated": 233448,
+   "stated_where": "WANDS README, 'Key features'",
+   "status": "MATCH"
+  },
+  {
+   "source": "WANDS",
+   "item": "label histogram",
+   "observed": {
+    "Exact": 25614,
+    "Irrelevant": 61201,
+    "Partial": 146633
+   },
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "WANDS",
+   "item": "judgments per query, median",
+   "observed": 216.5,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "WANDS",
+   "item": "products never judged",
+   "observed": 8,
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "AmazonQAC",
+   "item": "test rows",
+   "observed": 20000,
+   "stated": 20000,
+   "stated_where": "AmazonQAC dataset card (HF) ('20k samples')",
+   "status": "MATCH"
+  },
+  {
+   "source": "AmazonQAC",
+   "item": "test unique search terms",
+   "observed": 16667,
+   "stated": 16700,
+   "stated_where": "AmazonQAC dataset card (HF) ('16.7K')",
+   "status": "MATCH"
+  },
+  {
+   "source": "AmazonQAC",
+   "item": "test columns",
+   "observed": [
+    "query_id",
+    "session_id",
+    "past_search_terms",
+    "prefix",
+    "prefix_typed_time",
+    "final_search_term",
+    "search_time"
+   ],
+   "stated": null,
+   "stated_where": "",
+   "status": "observed (no stated figure)"
+  },
+  {
+   "source": "AmazonQAC",
+   "item": "train rows (parquet footers, 20 parts)",
+   "observed": 395550004,
+   "stated": 395000000,
+   "stated_where": "AmazonQAC dataset card (HF) ('395 million samples')",
+   "status": "MATCH"
+  },
+  {
+   "source": "AmazonQAC",
+   "item": "train rows vs brief",
+   "observed": 395550004,
+   "stated": 395600000,
+   "stated_where": "project brief ('395.6M')",
+   "status": "MATCH"
+  },
+  {
+   "source": "AmazonQAC",
+   "item": "train unique search terms",
+   "observed": null,
+   "stated": 40000000,
+   "stated_where": "AmazonQAC dataset card (HF) ('40M'); not verified: needs the full 59 GB train set",
+   "status": "NOT VERIFIED"
+  },
+  {
+   "source": "Home Depot",
+   "item": "unique search terms",
+   "observed": null,
+   "stated": 24601,
+   "stated_where": "project brief; NOT DOWNLOADED (Kaggle login needed, see docs/legal.md)",
+   "status": "NOT VERIFIED"
+  }
+ ]
+}

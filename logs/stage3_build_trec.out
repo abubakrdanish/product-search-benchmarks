@@ -1,0 +1,33 @@
+{'collection': 'trec', 'started_utc': '2026-12-08T07:24:36Z', 'dropped_empty_text_docs': 38487, 'n_docs': 1080171, 'n_queries': {'trec23': 186, 'trec24': 80}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 20940.48it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9423.17it/s]
+{
+ "collection": "trec",
+ "started_utc": "2026-12-08T07:24:36Z",
+ "dropped_empty_text_docs": 38487,
+ "n_docs": 1080171,
+ "n_queries": {
+  "trec23": 186,
+  "trec24": 80
+ },
+ "bm25_search_trec23_s": 0.4,
+ "bm25_search_trec24_s": 0.1,
+ "dense": {
+  "model": "sentence-transformers/all-MiniLM-L12-v2",
+  "device": "mps",
+  "max_seq_length": 128
+ },
+ "dense_encode_s": 2502.6,
+ "mps_cpu_check_trec23": {
+  "share_queries_all_within_1e-4": 1.0,
+  "max_abs_diff": 5.364418029785156e-07
+ },
+ "dense_search_trec23_s": 2.3,
+ "mps_cpu_check_trec24": {
+  "share_queries_all_within_1e-4": 1.0,
+  "max_abs_diff": 4.470348358154297e-07
+ },
+ "dense_search_trec24_s": 0.9,
+ "finished_utc": "2026-12-08T08:06:40Z"
+}

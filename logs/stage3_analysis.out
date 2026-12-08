@@ -1,0 +1,13 @@
+wands   n=  480  BM25 hole@10 0.193  dense 0.172  diff -0.021 [-0.042,-0.000]
+esci    n= 8956  BM25 hole@10 0.672  dense 0.709  diff +0.038 [+0.033,+0.043]
+trec23  n=  186  BM25 hole@10 0.004  dense 0.046  diff +0.042 [+0.026,+0.060]
+trec24  n=   80  BM25 hole@10 0.000  dense 0.131  diff +0.131 [+0.091,+0.174]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 16274.43it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+rerank scoring 3s
+R-full  gains=paper floor 0.7466  BM25 0.8198  dense 0.8293
+R-10    gains=paper floor 0.5776  BM25 0.6949  dense 0.7105
+C-10    gains=paper floor 0.0000  BM25 0.2956  dense 0.2710
+R-full  gains=code  floor 0.7141  BM25 0.7985  dense 0.8062
+R-10    gains=code  floor 0.5422  BM25 0.6729  dense 0.6854
+C-10    gains=code  floor 0.0000  BM25 0.2948  dense 0.2677

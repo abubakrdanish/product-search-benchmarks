@@ -1,0 +1,22 @@
+{
+ "collection": "wands",
+ "started_utc": "2026-12-08T07:05:24Z",
+ "n_docs": 42994,
+ "n_queries": {
+  "wands": 480
+ },
+ "bm25_index_s": 4.2,
+ "bm25_search_wands_s": 0.5,
+ "dense": {
+  "model": "sentence-transformers/all-MiniLM-L12-v2",
+  "device": "mps",
+  "max_seq_length": 128
+ },
+ "dense_encode_s": 79.8,
+ "mps_cpu_check_wands": {
+  "share_queries_all_within_1e-4": 1.0,
+  "max_abs_diff": 6.258487701416016e-07
+ },
+ "dense_search_wands_s": 0.2,
+ "finished_utc": "2026-12-08T07:07:36Z"
+}

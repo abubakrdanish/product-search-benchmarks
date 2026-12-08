@@ -1,0 +1,22 @@
+{
+ "collection": "esci",
+ "started_utc": "2026-12-08T07:07:42Z",
+ "n_docs": 482105,
+ "n_queries": {
+  "esci": 8956
+ },
+ "bm25_index_s": 9.7,
+ "bm25_search_esci_s": 5.8,
+ "dense": {
+  "model": "sentence-transformers/all-MiniLM-L12-v2",
+  "device": "mps",
+  "max_seq_length": 128
+ },
+ "dense_encode_s": 841.8,
+ "mps_cpu_check_esci": {
+  "share_queries_all_within_1e-4": 1.0,
+  "max_abs_diff": 8.344650268554688e-07
+ },
+ "dense_search_esci_s": 31.7,
+ "finished_utc": "2026-12-08T07:22:54Z"
+}

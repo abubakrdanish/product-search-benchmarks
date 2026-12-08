@@ -1,0 +1,23 @@
+2026-12-08T06:21:18Z    51630 bytes  data/raw/trec/2023-test-queries.tsv  <- https://trec.nist.gov/data/product/2023-test-queries.tsv
+2026-12-08T06:21:21Z  2111385 bytes  data/raw/trec/2023-product-qrels.txt  <- https://trec.nist.gov/data/product/2023-product-qrels.txt
+2026-12-08T06:21:22Z     3724 bytes  data/raw/trec/2024-test-queries.tsv  <- https://trec.nist.gov/data/product/2024-test-queries.tsv
+2026-12-08T06:21:24Z   606172 bytes  data/raw/trec/2024-qrels.txt  <- https://trec.nist.gov/data/product/2024-qrels.txt
+2026-12-08T06:21:26Z  2111385 bytes  data/raw/trec/hf-2023test.qrel  <- https://huggingface.co/datasets/trec-product-search/product-search-2023-qrels/resolve/main/2023test.qrel
+2026-12-08T06:21:28Z     6558 bytes  data/raw/trec/hf-2023_test_queries.tsv.gz  <- https://huggingface.co/datasets/trec-product-search/product-search-2023-queries/resolve/main/2023_test_queries.tsv.gz
+2026-12-08T06:21:28Z     3232 bytes  data/raw/trec/hf-2024_test_queries.tsv  <- https://huggingface.co/datasets/trec-product-search/product-search-2024-queries/resolve/main/2024_test_queries.tsv
+2026-12-08T06:21:30Z   945857 bytes  data/raw/trec/qid2query.tsv  <- https://huggingface.co/datasets/trec-product-search/product-search-corpus/resolve/main/data/qid2query.tsv
+2026-12-08T06:22:48Z  570693517 bytes  data/raw/trec/corpus-simple.jsonl.gz  <- https://huggingface.co/datasets/trec-product-search/product-search-corpus/resolve/main/corpus-simple.jsonl.gz
+2026-12-08T06:22:53Z  29790440 bytes  data/raw/trec/trecid2asin.pickle  <- https://huggingface.co/datasets/trec-product-search/product-search-corpus/resolve/main/trecid2asin.pickle
+2026-12-08T06:23:16Z  51286808 bytes  data/raw/esci/shopping_queries_dataset_examples.parquet  <- https://media.githubusercontent.com/media/amazon-science/esci-data/main/shopping_queries_dataset/shopping_queries_dataset_examples.parquet
+2026-12-08T06:31:26Z  1108857465 bytes  data/raw/esci/shopping_queries_dataset_products.parquet  <- https://media.githubusercontent.com/media/amazon-science/esci-data/main/shopping_queries_dataset/shopping_queries_dataset_products.parquet
+2026-12-08T06:31:27Z  1682802 bytes  data/raw/esci/shopping_queries_dataset_sources.csv  <- https://raw.githubusercontent.com/amazon-science/esci-data/main/shopping_queries_dataset/shopping_queries_dataset_sources.csv
+2026-12-08T06:32:03Z  90621131 bytes  data/raw/wands/product.csv  <- https://raw.githubusercontent.com/wayfair/WANDS/main/dataset/product.csv
+2026-12-08T06:32:03Z    19942 bytes  data/raw/wands/query.csv  <- https://raw.githubusercontent.com/wayfair/WANDS/main/dataset/query.csv
+2026-12-08T06:32:06Z  5736234 bytes  data/raw/wands/label.csv  <- https://raw.githubusercontent.com/wayfair/WANDS/main/dataset/label.csv
+2026-12-08T06:32:09Z  7293466 bytes  data/raw/amazonqac/test.parquet  <- https://huggingface.co/datasets/amazon/AmazonQAC/resolve/main/test/part-00000-ba5fc3b2-05ee-452d-bf3d-84a2fd6a463a-c000.snappy.parquet
+done 2026-12-08T06:32:09Z
+7.0M	data/raw/amazonqac
+1.1G	data/raw/esci
+595M	data/raw/trec
+102M	data/raw/wands
+2026-12-08T06:36:28Z  1103769132 bytes data/raw/trec/corpus.jsonl.gz <- HF product-search-corpus/corpus.jsonl.gz

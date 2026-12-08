@@ -1,0 +1,60 @@
+DIFFERS                      TREC       corpus products (corpus-simple.jsonl.gz)             obs=1118658  stated=1661907
+DIFFERS                      TREC       corpus products, brief's figure                      obs=1118658  stated=1800000
+MATCH                        TREC       corpus.jsonl.gz products (same docids as simple)     obs=1118658  stated=1118658
+MATCH                        TREC       corpus.jsonl.gz docids == corpus-simple docids       obs=True  stated=True
+observed (no stated figure)  TREC       unique docids                                        obs=1118658  stated=None
+observed (no stated figure)  TREC       products with empty title                            obs=38554  stated=None
+observed (no stated figure)  TREC       trecid2asin entries                                  obs=1661908  stated=None
+MATCH                        TREC       2023 test queries                                    obs=926  stated=926
+DIFFERS                      TREC       2023 judged topics in qrels file                     obs=186  stated=182
+MATCH                        TREC       2023 judged topics, paper's other figure             obs=186  stated=186
+observed (no stated figure)  TREC       2023 judgments                                       obs=115490  stated=None
+MATCH                        TREC       2023 judged topics absent from the query file        obs=0  stated=0
+observed (no stated figure)  TREC       2023 topics with no grade>=2 product                 obs=8  stated=None
+observed (no stated figure)  TREC       2023 queries that are a bare ASIN (B0 + 8 chars)     obs=157  stated=None
+MATCH                        TREC       2023 judged queries that are a bare ASIN             obs=0  stated=0
+DIFFERS                      TREC       2023 judged docids not in corpus                     obs=107  stated=0
+NOT VERIFIED                 TREC       2023 runs pooled                                     obs=None  stated=62
+observed (no stated figure)  TREC       2023 judgments on products outside the corpus, by grade obs={0: 109}  stated=None
+MATCH                        TREC       2023 judgments of grade >= 1 outside the corpus      obs=0  stated=0
+observed (no stated figure)  TREC       2024 judgments on products outside the corpus, by grade obs={-1: 2, 0: 229}  stated=None
+MATCH                        TREC       2024 judgments of grade >= 1 outside the corpus      obs=0  stated=0
+observed (no stated figure)  TREC       2024 test queries                                    obs=117  stated=None
+observed (no stated figure)  TREC       2024 judged topics                                   obs=80  stated=None
+observed (no stated figure)  TREC       2024 judgments                                       obs=33020  stated=None
+observed (no stated figure)  TREC       2024 judgments with grade -1                         obs=641  stated=None
+MATCH                        TREC       2024 judged topics absent from the query file        obs=0  stated=0
+DIFFERS                      TREC       2024 judged docids not in corpus                     obs=226  stated=0
+observed (no stated figure)  TREC       2023 grade histogram                                 obs={0: 102640, 1: 8873, 2: 2538, 3: 1439}  stated=None
+observed (no stated figure)  TREC       2024 grade histogram                                 obs={-1: 641, 0: 14504, 1: 8603, 2: 5875, 3: 3397}  stated=None
+observed (no stated figure)  TREC       judged per topic 2023 (median)                       obs=608.0  stated=None
+observed (no stated figure)  TREC       judged per topic 2024 (median)                       obs=382.0  stated=None
+DIFFERS                      ESCI       example rows, all locales                            obs=2621288  stated=2621738
+MATCH                        ESCI       unique queries, all locales                          obs=130652  stated=130652
+DIFFERS                      ESCI       US example rows (judgments)                          obs=1818825  stated=1819105
+MATCH                        ESCI       US unique queries                                    obs=97345  stated=97345
+MATCH                        ESCI       US judgments per query, mean                         obs=18.7  stated=18.7
+MATCH                        ESCI       US judgments per query, median                       obs=16.0  stated=16
+DIFFERS                      ESCI       US small-version rows                                obs=601354  stated=601462
+MATCH                        ESCI       US small-version queries                             obs=29844  stated=29844
+observed (no stated figure)  ESCI       US judged distinct products (large version)          obs=1215851  stated=None
+MATCH                        ESCI       US judged distinct products, small version           obs=482105  stated=482105
+observed (no stated figure)  ESCI       US small-version judgments per query, median         obs=16.0  stated=None
+observed (no stated figure)  ESCI       products judged, all locales (large)                 obs=1802772  stated=None
+observed (no stated figure)  ESCI       US products in products file                         obs=1215854  stated=None
+observed (no stated figure)  ESCI       products file rows, all locales                      obs=1814924  stated=None
+observed (no stated figure)  ESCI       US label histogram                                   obs={'I': 161905, 'E': 1247558, 'S': 369313, 'C': 40049}  stated=None
+observed (no stated figure)  ESCI       US split histogram (large)                           obs={'train': 1393063, 'test': 425762}  stated=None
+MATCH                        WANDS      products                                             obs=42994  stated=42994
+MATCH                        WANDS      queries                                              obs=480  stated=480
+MATCH                        WANDS      judgments                                            obs=233448  stated=233448
+observed (no stated figure)  WANDS      label histogram                                      obs={'Exact': 25614, 'Irrelevant': 61201, 'Partial': 146633}  stated=None
+observed (no stated figure)  WANDS      judgments per query, median                          obs=216.5  stated=None
+observed (no stated figure)  WANDS      products never judged                                obs=8  stated=None
+MATCH                        AmazonQAC  test rows                                            obs=20000  stated=20000
+MATCH                        AmazonQAC  test unique search terms                             obs=16667  stated=16700
+observed (no stated figure)  AmazonQAC  test columns                                         obs=['query_id', 'session_id', 'past_search_terms', 'prefix', 'prefix_typed_time', 'final_search_term', 'search_time']  stated=None
+MATCH                        AmazonQAC  train rows (parquet footers, 20 parts)               obs=395550004  stated=395000000
+MATCH                        AmazonQAC  train rows vs brief                                  obs=395550004  stated=395600000
+NOT VERIFIED                 AmazonQAC  train unique search terms                            obs=None  stated=40000000
+NOT VERIFIED                 Home Depot unique search terms                                  obs=None  stated=24601
