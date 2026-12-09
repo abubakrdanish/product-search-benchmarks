@@ -1,0 +1,24 @@
+{'started_utc': '2026-12-09T06:26:35Z', 'governed_by': 'PREREGISTRATION.md Amendment 1 (POST-HOC), sha256 cd6c9790…', 'n_docs_collection': 1118658, 'n_docs_encoded': 1080171, 'n_excluded_empty': 38487}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10257.16it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10249.73it/s]
+plaintext dense nDCG@10 0.6448  target 0.5288  delta +0.1160  -> gap unexplained
+{
+ "governed_by": "PREREGISTRATION.md Amendment 1 (POST-HOC), sha256 cd6c979055edb0f4f87268da656fdcb46d3c329131e0d550bc642c46de6adca8",
+ "system": "all-MiniLM-L12-v2, text = title + ' ' + text parsed out of the JSON wrapper; model defaults",
+ "run": "runs/stage5/trec23-dense-plaintext.run",
+ "ndcg@10": 0.6448440860215053,
+ "target": 0.5288,
+ "delta": 0.11604408602150529,
+ "tolerance": 0.02,
+ "within_tolerance": false,
+ "interpretation": "gap unexplained",
+ "ci95_context_only": [
+  0.6039265456989248,
+  0.6830959543010753
+ ],
+ "hole@10": 0.04784946236559139,
+ "n_topics": 186,
+ "n_docs_encoded": 1080171,
+ "encode_s": 2529.6
+}

@@ -1,0 +1,39 @@
+{'started_utc': '2026-12-09T04:52:40Z', 'criteria': 'criteria/stage5_criteria.md', 'collection_sha256': 'd7f46d94938dc880281c6206ffd350d0c1a2d3e2af7732a8f99d1d28578162b6', 'n_topics': 186, 'n_docs_nonempty_contents': 1118658}
+BM25 done
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9169.24it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+<repo>/scripts/stage5_gate.py:138: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  E = np.zeros((len(ids), model.get_sentence_embedding_dimension()), dtype=np.float32)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8254.87it/s]
+bm25  nDCG@10 0.6556  target 0.6540  delta +0.0016  PASS (tol 0.005)
+dense nDCG@10 0.6137  target 0.5288  delta +0.0849  MISS (tol 0.02)
+{
+ "bm25": {
+  "target_run": "BM25-pyserini-simple-collection",
+  "target": 0.654,
+  "tolerance": 0.005,
+  "ndcg@10": 0.6556150537634408,
+  "delta": 0.0016150537634407325,
+  "within_tolerance": true,
+  "ci95_context_only": [
+   0.6148182795698925,
+   0.6950087365591396
+  ],
+  "topics_with_results": 186,
+  "n_topics": 186
+ },
+ "dense": {
+  "target_run": "simple-all-MiniLM-L12-v2-zero-shot",
+  "target": 0.5288,
+  "tolerance": 0.02,
+  "ndcg@10": 0.6136758064516129,
+  "delta": 0.08487580645161286,
+  "within_tolerance": false,
+  "ci95_context_only": [
+   0.5719568010752688,
+   0.6535619220430108
+  ],
+  "topics_with_results": 186,
+  "n_topics": 186
+ }
+}

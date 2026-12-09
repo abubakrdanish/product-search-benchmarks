@@ -1,0 +1,77 @@
+{
+ "written_utc": "2026-12-09T05:38:48Z",
+ "criteria": "criteria/stage5_criteria.md",
+ "targets_source": "TREC 2023 overview, arXiv:2311.07861v2, Table 3",
+ "collection": "trec-product-search/product-search-corpus data/pyserini-simple/collection.jsonl.gz, sha256 d7f46d94938dc880281c6206ffd350d0c1a2d3e2af7732a8f99d1d28578162b6",
+ "eval": "trec_eval 9.0.7 -c -m ndcg_cut.10, 186 judged topics",
+ "results": {
+  "bm25": {
+   "target_run": "BM25-pyserini-simple-collection",
+   "target": 0.654,
+   "tolerance": 0.005,
+   "ndcg@10": 0.6556150537634408,
+   "delta": 0.0016150537634407325,
+   "within_tolerance": true,
+   "ci95_context_only": [
+    0.6148182795698925,
+    0.6950087365591396
+   ],
+   "topics_with_results": 186,
+   "n_topics": 186
+  },
+  "dense": {
+   "target_run": "simple-all-MiniLM-L12-v2-zero-shot",
+   "target": 0.5288,
+   "tolerance": 0.02,
+   "ndcg@10": 0.6136758064516129,
+   "delta": 0.08487580645161286,
+   "within_tolerance": false,
+   "ci95_context_only": [
+    0.5719568010752688,
+    0.6535619220430108
+   ],
+   "topics_with_results": 186,
+   "n_topics": 186
+  }
+ },
+ "gate": {
+  "verdict": "STOP",
+  "reason": "dense nDCG@10 0.6137 vs target 0.5288: delta +0.0849 exceeds tolerance 0.02 on all 186 judged topics; BM25 passes (delta +0.0016)",
+  "check_182_vs_186": {
+   "documented_rule_found": false,
+   "sources_searched": [
+    "TREC 2023 overview arXiv:2311.07861v2 (says 182 assessed; no rule)",
+    "trec.nist.gov/data/product2023.html (links only)",
+    "HF trec-product-search 2023 queries and qrels repos (no dataset card)",
+    "track site 2023 data table (lists 186)"
+   ],
+   "bound_any_182_subset": {
+    "min_mean": 0.6052,
+    "max_mean": 0.6272,
+    "note": "range over all 182-topic subsets (drop 4 highest / 4 lowest); computed as a bound, no subset chosen; every subset misses"
+   }
+  },
+  "explanation_admitted": null,
+  "decided_utc": "2026-12-09",
+  "amendment": "PREREGISTRATION.md Amendment 1 (POST-HOC, 2026-12-09), sha256 cd6c9790\u2026: STOP verdict stands as recorded; project continues to Stage 6 by the amendment's decision"
+ },
+ "diagnostic_amendment1": {
+  "governed_by": "PREREGISTRATION.md Amendment 1 (POST-HOC), sha256 cd6c979055edb0f4f87268da656fdcb46d3c329131e0d550bc642c46de6adca8",
+  "system": "all-MiniLM-L12-v2, text = title + ' ' + text parsed out of the JSON wrapper; model defaults",
+  "run": "runs/stage5/trec23-dense-plaintext.run",
+  "ndcg@10": 0.6448440860215053,
+  "target": 0.5288,
+  "delta": 0.11604408602150529,
+  "tolerance": 0.02,
+  "within_tolerance": false,
+  "interpretation": "gap unexplained",
+  "ci95_context_only": [
+   0.6039265456989248,
+   0.6830959543010753
+  ],
+  "hole@10": 0.04784946236559139,
+  "n_topics": 186,
+  "n_docs_encoded": 1080171,
+  "encode_s": 2529.6
+ }
+}

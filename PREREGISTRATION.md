@@ -176,3 +176,42 @@ holes in 2023 and 2024, and the ESCI floors.
   timestamps. That proves the file was not changed after the logged hash, but not when the hash was made.
 - An external timestamp (for example, committing this file and pushing it before Stage 5 starts, or an OpenTimestamps
   proof) would close that gap. It is the owner's call; Claude does not commit or push.
+
+---
+
+## Amendment 1 (POST-HOC, written after the Stage 5 STOP, 2026-12-09)
+
+**This amendment was written after the Stage 5 result was known.** It does not edit any text above.
+
+**What happened.**
+- The dense gate missed upward: nDCG@10 0.6137 against the target 0.5288 (`simple-all-MiniLM-L12-v2-zero-shot`),
+  tolerance 0.02, on all 186 judged topics.
+- The stop rule was written to catch a broken harness.
+- BM25 reproduced within 0.0016 (0.6556 against 0.6540) on the same qrels, topics and scoring.
+- The owner-ordered checks on the existing dense run (2026-12-09) found no restriction to judged products:
+  - Retrieval was over all 1,118,658 documents, and every topic returned 100 results.
+  - 7,803 of the 18,326 distinct retrieved docids appear in no qrels entry.
+  - Hole@10 is 11.4%.
+  - The dense retrieval path reads no qrels, topic filter or judged-document list. The qrels select only the 186
+    evaluated topic ids and are used in scoring.
+
+**One diagnostic will run.**
+- Model: all-MiniLM-L12-v2 (revision a50ef00143), on the same collection
+  (`data/pyserini-simple/collection.jsonl.gz`, sha256 d7f46d94…).
+- Text: each document's text is taken as title + " " + text, parsed out of the JSON wrapper in `contents`.
+- Model defaults: mean pooling, max_seq_length 128, normalised. Nothing is tuned.
+- Exact search, top 100, ties by docid ascending, scored on all 186 topics with trec_eval 9.0.7 `-c -m ndcg_cut.10`.
+- Operational detail: a document whose parsed title + " " + text is empty after stripping is excluded, as in
+  Stage 3 clarification 1.
+
+**Interpretation, fixed now.**
+- Within 0.02 of 0.5288 means "gap explained by input format".
+- Otherwise: "gap unexplained".
+
+**Decision, fixed now and independent of the diagnostic.**
+- The project continues to Stage 6.
+- The dense non-reproduction is reported in the write-up as a finding and a limitation.
+- The harness is described as validated on BM25 only, with dense checked internally (MPS/CPU agreement and the checks
+  above).
+
+**Everything else in this pre-registration is unchanged.**

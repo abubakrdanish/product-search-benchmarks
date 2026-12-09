@@ -1,0 +1,25 @@
+{'started_utc': '2026-12-08T11:18:19Z', 'criteria': 'criteria/stage5_criteria.md', 'collection_sha256': 'd7f46d94938dc880281c6206ffd350d0c1a2d3e2af7732a8f99d1d28578162b6', 'n_topics': 186, 'n_docs_nonempty_contents': 1118658}
+BM25 done
+bm25  nDCG@10 0.6556  target 0.6540  delta +0.0016  PASS (tol 0.005)
+{
+ "bm25": {
+  "target_run": "BM25-pyserini-simple-collection",
+  "target": 0.654,
+  "tolerance": 0.005,
+  "ndcg@10": 0.6556150537634408,
+  "delta": 0.0016150537634407325,
+  "within_tolerance": true,
+  "ci95_context_only": [
+   0.6148182795698925,
+   0.6950087365591396
+  ],
+  "topics_with_results": 186,
+  "n_topics": 186
+ },
+ "dense": {
+  "target_run": "simple-all-MiniLM-L12-v2-zero-shot",
+  "target": 0.5288,
+  "tolerance": 0.02,
+  "status": "not run yet"
+ }
+}

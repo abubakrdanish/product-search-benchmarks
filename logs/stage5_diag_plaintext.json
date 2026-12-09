@@ -1,0 +1,21 @@
+{
+ "started_utc": "2026-12-09T06:26:35Z",
+ "governed_by": "PREREGISTRATION.md Amendment 1 (POST-HOC), sha256 cd6c9790\u2026",
+ "n_docs_collection": 1118658,
+ "n_docs_encoded": 1080171,
+ "n_excluded_empty": 38487,
+ "dense": {
+  "model": "sentence-transformers/all-MiniLM-L12-v2",
+  "revision": "a50ef00143b4d5391434df20ae11632588ac25be",
+  "device": "mps",
+  "max_seq_length": 128,
+  "pooling": "mean",
+  "normalised": true
+ },
+ "dense_encode_s": 2529.6,
+ "mps_cpu_check": {
+  "share_queries_all_within_1e-4": 1.0,
+  "max_abs_diff": 5.364418029785156e-07
+ },
+ "finished_utc": "2026-12-09T07:09:06Z"
+}

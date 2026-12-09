@@ -1,0 +1,43 @@
+{'started_utc': '2026-12-08T11:16:55Z', 'criteria': 'criteria/stage5_criteria.md', 'collection_sha256': 'd7f46d94938dc880281c6206ffd350d0c1a2d3e2af7732a8f99d1d28578162b6', 'n_topics': 186, 'n_docs_nonempty_contents': 1118658}
+2026-12-08 22:17:05,214 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:209) - Setting log level to INFO
+2026-12-08 22:17:05,216 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:212) - ============ Loading Index Configuration ============
+2026-12-08 22:17:05,216 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:213) - AbstractIndexer settings:
+2026-12-08 22:17:05,216 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:214) -  + DocumentCollection path: <repo>/data/pyserini-simple
+2026-12-08 22:17:05,216 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:215) -  + CollectionClass: JsonCollection
+2026-12-08 22:17:05,217 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:216) -  + Index path: <repo>/indexes/bm25-trec-pyserini-simple
+2026-12-08 22:17:05,217 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:217) -  + Threads: 8
+2026-12-08 22:17:05,217 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:218) -  + Optimize (merge segments)? false
+2026-12-08 22:17:05,282 INFO  [main] index.IndexCollection (IndexCollection.java:240) - Using DefaultEnglishAnalyzer
+2026-12-08 22:17:05,282 INFO  [main] index.IndexCollection (IndexCollection.java:241) - Stemmer: porter
+2026-12-08 22:17:05,282 INFO  [main] index.IndexCollection (IndexCollection.java:242) - Keep stopwords? false
+2026-12-08 22:17:05,282 INFO  [main] index.IndexCollection (IndexCollection.java:243) - Stopwords file: null
+2026-12-08 22:17:05,361 INFO  [main] index.IndexCollection (IndexCollection.java:191) - IndexCollection settings:
+2026-12-08 22:17:05,361 INFO  [main] index.IndexCollection (IndexCollection.java:192) -  + Generator: DefaultLuceneDocumentGenerator
+2026-12-08 22:17:05,361 INFO  [main] index.IndexCollection (IndexCollection.java:193) -  + Language: en
+2026-12-08 22:17:05,361 INFO  [main] index.IndexCollection (IndexCollection.java:194) -  + Stemmer: porter
+2026-12-08 22:17:05,362 INFO  [main] index.IndexCollection (IndexCollection.java:195) -  + Keep stopwords? false
+2026-12-08 22:17:05,362 INFO  [main] index.IndexCollection (IndexCollection.java:196) -  + Stopwords: null
+2026-12-08 22:17:05,362 INFO  [main] index.IndexCollection (IndexCollection.java:197) -  + Store positions? false
+2026-12-08 22:17:05,362 INFO  [main] index.IndexCollection (IndexCollection.java:198) -  + Store docvectors? false
+2026-12-08 22:17:05,362 INFO  [main] index.IndexCollection (IndexCollection.java:199) -  + Store document "contents" field? false
+2026-12-08 22:17:05,362 INFO  [main] index.IndexCollection (IndexCollection.java:200) -  + Store document "raw" field? false
+2026-12-08 22:17:05,363 INFO  [main] index.IndexCollection (IndexCollection.java:201) -  + Additional fields to index: []
+2026-12-08 22:17:05,363 INFO  [main] index.IndexCollection (IndexCollection.java:202) -  + Whitelist: null
+2026-12-08 22:17:05,363 INFO  [main] index.IndexCollection (IndexCollection.java:203) -  + Pretokenized?: false
+2026-12-08 22:17:05,363 INFO  [main] index.IndexCollection (IndexCollection.java:204) -  + Codec: Lucene104
+2026-12-08 22:17:05,363 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:242) - ============ Indexing Collection ============
+2026-12-08 22:17:05,365 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:251) - Thread pool with 8 threads initialized.
+2026-12-08 22:17:05,365 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:252) - 1 file found in <repo>/data/pyserini-simple
+2026-12-08 22:17:05,365 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:253) - Starting to index...
+2026-12-08 22:17:59,760 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:293) - Indexing Complete! 1,118,658 documents indexed
+2026-12-08 22:17:59,761 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:294) - ============ Final Counter Values ============
+2026-12-08 22:17:59,761 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:295) - indexed:        1,118,658
+2026-12-08 22:17:59,761 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:296) - unindexable:            0
+2026-12-08 22:17:59,761 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:297) - empty:                  0
+2026-12-08 22:17:59,761 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:298) - skipped:                0
+2026-12-08 22:17:59,761 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:299) - errors:                 0
+2026-12-08 22:17:59,765 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:302) - Total 1,118,658 documents indexed in 00:00:54
+BM25 done
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10774.34it/s]
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

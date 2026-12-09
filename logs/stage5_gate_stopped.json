@@ -1,0 +1,9 @@
+{
+ "started_utc": "2026-12-08T11:16:55Z",
+ "criteria": "criteria/stage5_criteria.md",
+ "collection_sha256": "d7f46d94938dc880281c6206ffd350d0c1a2d3e2af7732a8f99d1d28578162b6",
+ "n_topics": 186,
+ "n_docs_nonempty_contents": 1118658,
+ "bm25_index_s": 57.9,
+ "bm25_index_num_docs": 1118658
+}
