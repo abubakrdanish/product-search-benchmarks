@@ -1,0 +1,136 @@
+{
+ "written_utc": "2026-12-09T11:18:37Z",
+ "criteria": "criteria/stage6_criteria.md",
+ "note": "times under nice -n 10 on a machine not held quiet; not Stage 11 latency",
+ "results": {
+  "wands-D1": {
+   "n_docs": 42994,
+   "dim": 384,
+   "matrix_bytes": 66038912,
+   "encode_s": 79.8,
+   "build_note": "reused Stage 3 embeddings; time is the Stage 3 encode (not under nice)",
+   "queries": {
+    "wands": {
+     "n": 480,
+     "query_encode_plus_search_s": 1.8
+    }
+   }
+  },
+  "wands-D2": {
+   "n_docs": 42994,
+   "dim": 768,
+   "matrix_bytes": 132077952,
+   "encode_s": 205.65,
+   "build_note": "encoded in Stage 6 under nice -n 10",
+   "queries": {
+    "wands": {
+     "n": 480,
+     "query_encode_plus_search_s": 0.4
+    }
+   }
+  },
+  "wands-D3": {
+   "n_docs": 42994,
+   "dim": 384,
+   "matrix_bytes": 66039168,
+   "encode_s": 76.78,
+   "build_note": "encoded in Stage 6 under nice -n 10",
+   "queries": {
+    "wands": {
+     "n": 480,
+     "query_encode_plus_search_s": 0.3
+    }
+   }
+  },
+  "esci-D1": {
+   "n_docs": 482105,
+   "dim": 384,
+   "matrix_bytes": 740513408,
+   "encode_s": 841.8,
+   "build_note": "reused Stage 3 embeddings; time is the Stage 3 encode (not under nice)",
+   "queries": {
+    "esci": {
+     "n": 8956,
+     "query_encode_plus_search_s": 34.9
+    }
+   }
+  },
+  "esci-D2": {
+   "n_docs": 482105,
+   "dim": 768,
+   "matrix_bytes": 1481029760,
+   "encode_s": 1399.23,
+   "build_note": "encoded in Stage 6 under nice -n 10",
+   "queries": {
+    "esci": {
+     "n": 8956,
+     "query_encode_plus_search_s": 40.8
+    }
+   }
+  },
+  "esci-D3": {
+   "n_docs": 482105,
+   "dim": 384,
+   "matrix_bytes": 740516480,
+   "encode_s": 444.64,
+   "build_note": "encoded in Stage 6 under nice -n 10",
+   "queries": {
+    "esci": {
+     "n": 8956,
+     "query_encode_plus_search_s": 33.1
+    }
+   }
+  },
+  "trec-D1": {
+   "n_docs": 1080171,
+   "dim": 384,
+   "matrix_bytes": 1659142784,
+   "encode_s": 2502.6,
+   "build_note": "reused Stage 3 embeddings; time is the Stage 3 encode (not under nice)",
+   "queries": {
+    "trec23": {
+     "n": 186,
+     "query_encode_plus_search_s": 3.0
+    },
+    "trec24": {
+     "n": 80,
+     "query_encode_plus_search_s": 1.1
+    }
+   }
+  },
+  "trec-D2": {
+   "n_docs": 1080171,
+   "dim": 768,
+   "matrix_bytes": 3318292352,
+   "encode_s": 4155.58,
+   "build_note": "encoded in Stage 6 under nice -n 10",
+   "queries": {
+    "trec23": {
+     "n": 186,
+     "query_encode_plus_search_s": 2.8
+    },
+    "trec24": {
+     "n": 80,
+     "query_encode_plus_search_s": 1.1
+    }
+   }
+  },
+  "trec-D3": {
+   "n_docs": 1080171,
+   "dim": 384,
+   "matrix_bytes": 1659149696,
+   "encode_s": 1343.04,
+   "build_note": "encoded in Stage 6 under nice -n 10",
+   "queries": {
+    "trec23": {
+     "n": 186,
+     "query_encode_plus_search_s": 2.8
+    },
+    "trec24": {
+     "n": 80,
+     "query_encode_plus_search_s": 1.1
+    }
+   }
+  }
+ }
+}

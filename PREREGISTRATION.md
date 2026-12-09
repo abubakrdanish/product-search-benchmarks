@@ -215,3 +215,29 @@ holes in 2023 and 2024, and the ESCI floors.
   above).
 
 **Everything else in this pre-registration is unchanged.**
+
+---
+
+## Amendment 2 (POST-HOC, 2026-12-09, written after Stage 6)
+
+**This amendment was written after Stage 6 results were seen.** It does not edit any text above.
+
+**What was seen.**
+- Stage 6 computed TREC Hole@10 for D2 and D3 at the owner's instruction: the Stage 6 prompt asked for Hole@10 on
+  TREC 2023 and 2024 for every dense system.
+- These are the quantities H5a and H5b test, so the direction of both was seen before Stage 8.
+- ESCI Hole@10 for D1 to D3 was also computed. That reveals part of H4's input: E_s for the dense systems.
+- M_s, which needs nDCG under C-10 and R-10, is still unseen. No nDCG has been computed for any Stage 6 system.
+
+**H5a and H5b.**
+- They stay in the Holm family of 11 and run exactly as pre-registered.
+- They are labelled "direction seen before testing" everywhere they appear.
+- They are not removed from the family, because removing them would loosen the threshold for the other tests.
+
+**Unaffected:** H1, H2a, H2b, H3a, H3b and H6a to H6c. No input to them has been computed.
+
+**Standing rule from now on.**
+- Stages 7 onward produce run files only.
+- Every metric is computed in Stage 8 or later, in the stage that tests it.
+
+**Everything else in this pre-registration, including Amendment 1, is unchanged.**
