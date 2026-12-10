@@ -11,3 +11,5 @@
 2026-12-09T11:24:56Z sha256 61b546dd4e5dbd5d8eb7372d896c22842ddab780a5d8d53b5a0ba21444916885 PREREGISTRATION.md (amendment 2, POST-HOC)
 2026-12-10T09:48:36Z sha256 9889a0cf160cd85eb7d729cabffe2a92032623359d7d89d716b638aec1f6dc0d criteria/stage7_criteria.md
 2026-12-10T09:53:02Z sha256 f701f0cc38adc0a71fdad37ed53a46d77f62096c7132e358c315d5b016174ab1 results/stage7_alpha.json (locked alphas, before any hybrid)
+2026-12-10T11:10:10Z sha256 5d51a3ae5f0a8c663c6a135ed37ad791791477e0e7cbc847f9bf76ea7f4b50fa criteria/stage8_criteria.md
+2026-12-10T11:12:36Z sha256 7f871e77e545c81b5bafeb3902328ceb0aa6fd21b9d2117c47d6fc4674f2ba87 criteria/stage8_criteria.md (v2: bias-corrected bootstrap tau for H6a/H6b; supersedes 5d51a3ae, kept as stage8_criteria_v1.md)
