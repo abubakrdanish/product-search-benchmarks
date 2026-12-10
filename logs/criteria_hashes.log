@@ -9,3 +9,5 @@
 2026-12-09T06:25:52Z sha256 cd6c979055edb0f4f87268da656fdcb46d3c329131e0d550bc642c46de6adca8 PREREGISTRATION.md (amendment 1, POST-HOC)
 2026-12-09T09:07:13Z sha256 f2c9685c89db7db198a748c8239789e4c53f3c2dca999b5b195c0bbce727762a criteria/stage6_criteria.md
 2026-12-09T11:24:56Z sha256 61b546dd4e5dbd5d8eb7372d896c22842ddab780a5d8d53b5a0ba21444916885 PREREGISTRATION.md (amendment 2, POST-HOC)
+2026-12-10T09:48:36Z sha256 9889a0cf160cd85eb7d729cabffe2a92032623359d7d89d716b638aec1f6dc0d criteria/stage7_criteria.md
+2026-12-10T09:53:02Z sha256 f701f0cc38adc0a71fdad37ed53a46d77f62096c7132e358c315d5b016174ab1 results/stage7_alpha.json (locked alphas, before any hybrid)
