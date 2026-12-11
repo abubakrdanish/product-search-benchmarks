@@ -13,3 +13,4 @@
 2026-12-10T09:53:02Z sha256 f701f0cc38adc0a71fdad37ed53a46d77f62096c7132e358c315d5b016174ab1 results/stage7_alpha.json (locked alphas, before any hybrid)
 2026-12-10T11:10:10Z sha256 5d51a3ae5f0a8c663c6a135ed37ad791791477e0e7cbc847f9bf76ea7f4b50fa criteria/stage8_criteria.md
 2026-12-10T11:12:36Z sha256 7f871e77e545c81b5bafeb3902328ceb0aa6fd21b9d2117c47d6fc4674f2ba87 criteria/stage8_criteria.md (v2: bias-corrected bootstrap tau for H6a/H6b; supersedes 5d51a3ae, kept as stage8_criteria_v1.md)
+2026-12-10T22:50:11Z sha256 e313435bab2d34cd426a4134d1061c69071da0e24f3035b688e63ebe4329efec criteria/stage10_criteria.md
