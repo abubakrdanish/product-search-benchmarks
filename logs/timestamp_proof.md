@@ -97,3 +97,15 @@ log, as for Entries 2 and 5.
 The criteria were hashed locally before any timing, including the discarded run, but pushed together with the
 results. GitHub's time proves only that they existed by 11:11:18Z. Their pre-timing status rests on the local hash
 log, as for Entries 2, 5 and 6.
+
+## Entry 8: write-up commit and tag v1.0
+
+| Item | Value |
+|---|---|
+| Commit | `8ba3345059fae42fe11599050b77faa8ef7f49c2` (README, requirements, Stage 3 hole summary, notes, licences, stage logs) |
+| GitHub-side push time | **2026-12-12T12:35:56Z**: repository activity API, `activity_type: push`, `ref: refs/heads/main`, `after: 8ba33450…`, activity id 54368444823 |
+| Annotated tag | `v1.0`, "Write-up complete" (tag object `1036527669330623b47455a952c92f14a3019ce8`, points at the commit above; confirmed on GitHub via the git refs API) |
+| Tag push time | the activity API lists no tag events, so the repository's `pushed_at` after the tag push is the record: 2026-12-12T12:36:00Z (as for `prereg-v1` in entry 1) |
+| README check at this commit | GitHub's rendered README has 11 tables, matching the 11 in the source, and no unrendered table rows; every repository file the README names (37 paths) exists at this commit |
+
+This entry is committed separately, after the commit it records.
