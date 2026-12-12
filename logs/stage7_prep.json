@@ -1,0 +1,77 @@
+{
+ "started_utc": "2026-12-10T09:49:49Z",
+ "criteria": "criteria/stage7_criteria.md",
+ "L2": {
+  "wands": {
+   "docs_in_set": 42994,
+   "empty_title_skipped": 0,
+   "index_s": 2.1,
+   "index_num_docs": 42994,
+   "index_bytes": 1335669
+  },
+  "esci": {
+   "docs_in_set": 482105,
+   "empty_title_skipped": 0,
+   "index_s": 4.0,
+   "index_num_docs": 482105,
+   "index_bytes": 27672676
+  },
+  "trec": {
+   "docs_in_set": 1080171,
+   "empty_title_skipped": 67,
+   "index_s": 6.9,
+   "index_num_docs": 1080104,
+   "index_bytes": 47313048
+  }
+ },
+ "search_s": {
+  "L1-wands": 0.7,
+  "L2-wands": 0.39,
+  "L1-esci": 5.66,
+  "L2-esci": 4.53,
+  "L1-trec23": 0.27,
+  "L2-trec23": 0.11,
+  "L1-trec24": 0.05,
+  "L2-trec24": 0.04
+ },
+ "assert_L1_equals_stage3": {
+  "wands": 0,
+  "esci": 0,
+  "trec23": 0,
+  "trec24": 0
+ },
+ "rerank": {
+  "L1-wands": {
+   "s": 2.8,
+   "judged_docs_scored_0_missing": 0
+  },
+  "L2-wands": {
+   "s": 2.2,
+   "judged_docs_scored_0_missing": 0
+  },
+  "L1-esci": {
+   "s": 2.2,
+   "judged_docs_scored_0_missing": 0
+  },
+  "L2-esci": {
+   "s": 2.1,
+   "judged_docs_scored_0_missing": 0
+  }
+ },
+ "assert_L1_rerank_esci_equals_stage3": 0,
+ "assert_Dk_equals_stage6": {
+  "wands-D1": 0,
+  "esci-D1": 0,
+  "trec23-D1": 0,
+  "trec24-D1": 0,
+  "wands-D2": 0,
+  "esci-D2": 0,
+  "trec23-D2": 0,
+  "trec24-D2": 0,
+  "wands-D3": 0,
+  "esci-D3": 0,
+  "trec23-D3": 0,
+  "trec24-D3": 0
+ },
+ "finished_utc": "2026-12-10T09:52:56Z"
+}

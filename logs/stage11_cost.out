@@ -1,0 +1,40 @@
+21:38:01 machine: {"chip": "Apple M4", "performance_cores": 4, "efficiency_cores": 6, "ram_gb": 24.0, "macos": "27.2.1 (26B131)", "python": "3.12.6", "torch": "2.15.0", "numpy": "2.5.5", "sentence_transformers": "6.3.0", "pyserini": "2.5.0", "jdk": "openjdk version \"21.0.13.1\" 2026-11-17 LTS", "torch_threads": 4, "mps_available": true}
+21:38:01 preconditions: {"checks": {"ac_power": true, "low_power_mode_off": true, "load1_below_2": true, "no_project_processes": true}, "project_processes_found": [], "load1": 1.64, "power_line": "Now drawing from 'AC Power'", "top5": [{"process": "Python", "cpu_pct": 58.7}, {"process": "xprotectd", "cpu_pct": 19.0}, {"process": "sysmond", "cpu_pct": 6.8}, {"process": "WindowServer", "cpu_pct": 5.1}, {"process": "notifyd", "cpu_pct": 0.7}]}
+21:38:04 collection esci
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 26211.11it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 25673.65it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 33331.79it/s]
+21:38:14 esci L1 cpu {'median_ms': 0.8548335, 'p95_ms': 1.1696624999999998, 'identical_to_run_file_share': 1.0}
+21:38:17 esci L2 cpu {'median_ms': 0.795542, 'p95_ms': 1.0235940499999998, 'identical_to_run_file_share': 1.0}
+21:39:20 esci D1 cpu {'median_ms': 20.8098545, 'p95_ms': 21.984597299999997, 'identical_to_run_file_share': 0.955}
+21:41:10 esci D2 cpu {'median_ms': 36.1003125, 'p95_ms': 37.48245385, 'identical_to_run_file_share': 0.882}
+21:42:03 esci D3 cpu {'median_ms': 17.3535415, 'p95_ms': 18.5608479, 'identical_to_run_file_share': 0.963}
+21:43:10 esci H-RRF-D1 cpu {'median_ms': 22.2477295, 'p95_ms': 23.569304449999997, 'identical_to_run_file_share': 0.969}
+21:44:19 esci H-WSF-D1 cpu {'median_ms': 22.359146, 'p95_ms': 23.712566350000003, 'identical_to_run_file_share': 0.964}
+21:46:12 esci H-RRF-D2 cpu {'median_ms': 37.245104, 'p95_ms': 38.6278024, 'identical_to_run_file_share': 0.949}
+21:48:05 esci H-WSF-D2 cpu {'median_ms': 37.3425205, 'p95_ms': 38.721991349999996, 'identical_to_run_file_share': 0.924}
+21:49:02 esci H-RRF-D3 cpu {'median_ms': 18.5108125, 'p95_ms': 19.759433950000002, 'identical_to_run_file_share': 0.978}
+21:49:58 esci H-WSF-D3 cpu {'median_ms': 18.526708499999998, 'p95_ms': 19.8085503, 'identical_to_run_file_share': 0.978}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 25292.92it/s]
+21:50:45 esci D1 mps {'median_ms': 14.607395499999999, 'p95_ms': 14.96804375, 'identical_to_run_file_share': 0.958}
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 33956.48it/s]
+21:51:49 esci D2 mps {'median_ms': 19.9619375, 'p95_ms': 20.8931024, 'identical_to_run_file_share': 0.882}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 31758.68it/s]
+21:52:28 esci D3 mps {'median_ms': 12.462333, 'p95_ms': 12.6233548, 'identical_to_run_file_share': 0.966}
+21:52:28 collection trec
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 26714.46it/s]
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 41651.48it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 25564.43it/s]
+21:52:37 trec L1 cpu {'median_ms': 1.5186875, 'p95_ms': 2.87143775, 'identical_to_run_file_share': 1.0}
+21:52:39 trec L2 cpu {'median_ms': 1.2817705, 'p95_ms': 2.08156225, 'identical_to_run_file_share': 1.0}
+21:53:11 trec D1 cpu {'median_ms': 38.534229499999995, 'p95_ms': 40.7476035, 'identical_to_run_file_share': 0.981203007518797}
+21:54:07 trec D2 cpu {'median_ms': 65.113146, 'p95_ms': 67.95820875, 'identical_to_run_file_share': 0.9473684210526315}
+21:54:36 trec D3 cpu {'median_ms': 34.0864165, 'p95_ms': 36.84242675, 'identical_to_run_file_share': 0.981203007518797}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 25308.26it/s]
+21:54:58 trec D1 mps {'median_ms': 24.2232085, 'p95_ms': 24.93120825, 'identical_to_run_file_share': 0.9849624060150376}
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 27832.14it/s]
+21:55:32 trec D2 mps {'median_ms': 38.260062, 'p95_ms': 39.69124975, 'identical_to_run_file_share': 0.9398496240601504}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 31937.11it/s]
+21:55:52 trec D3 mps {'median_ms': 21.595937499999998, 'p95_ms': 22.09890575, 'identical_to_run_file_share': 0.981203007518797}
+21:55:52 done

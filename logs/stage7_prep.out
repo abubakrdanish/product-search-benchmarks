@@ -1,0 +1,31 @@
+20:49:59 L2 index wands {'docs_in_set': 42994, 'empty_title_skipped': 0, 'index_s': 2.1, 'index_num_docs': 42994, 'index_bytes': 1335669}
+20:50:09 L2 index esci {'docs_in_set': 482105, 'empty_title_skipped': 0, 'index_s': 4.0, 'index_num_docs': 482105, 'index_bytes': 27672676}
+20:50:24 L2 index trec {'docs_in_set': 1080171, 'empty_title_skipped': 67, 'index_s': 6.9, 'index_num_docs': 1080104, 'index_bytes': 47313048}
+20:50:25 BM25 lists wands
+20:50:36 BM25 lists esci
+20:50:36 BM25 lists trec23
+20:50:36 BM25 lists trec24
+20:50:39 rerank L1 wands {'s': 2.8, 'judged_docs_scored_0_missing': 0}
+20:50:41 rerank L2 wands {'s': 2.2, 'judged_docs_scored_0_missing': 0}
+20:50:43 rerank L1 esci {'s': 2.2, 'judged_docs_scored_0_missing': 0}
+20:50:46 rerank L2 esci {'s': 2.1, 'judged_docs_scored_0_missing': 0}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10857.03it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+20:50:49 Dk lists D1 wands
+20:51:24 Dk lists D1 esci
+20:51:27 Dk lists D1 trec23
+20:51:28 Dk lists D1 trec24
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 10924.37it/s]
+20:51:30 Dk lists D2 wands
+20:52:09 Dk lists D2 esci
+20:52:15 Dk lists D2 trec23
+20:52:16 Dk lists D2 trec24
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11401.17it/s]
+20:52:18 Dk lists D3 wands
+20:52:49 Dk lists D3 esci
+20:52:52 Dk lists D3 trec23
+20:52:53 Dk lists D3 trec24
+20:52:55 D1 curve {'0.0': 0.721531, '0.1': 0.731475, '0.2': 0.747381, '0.3': 0.759188, '0.4': 0.771367, '0.5': 0.785708, '0.6': 0.787023, '0.7': 0.777258, '0.8': 0.768236, '0.9': 0.758925, '1.0': 0.744884} -> alpha 0.6 (tied: [0.6] )
+20:52:55 D2 curve {'0.0': 0.721531, '0.1': 0.726796, '0.2': 0.738457, '0.3': 0.744113, '0.4': 0.75071, '0.5': 0.75791, '0.6': 0.754242, '0.7': 0.746489, '0.8': 0.735263, '0.9': 0.72105, '1.0': 0.712612} -> alpha 0.5 (tied: [0.5] )
+20:52:56 D3 curve {'0.0': 0.721531, '0.1': 0.731043, '0.2': 0.742945, '0.3': 0.758351, '0.4': 0.766939, '0.5': 0.778043, '0.6': 0.776807, '0.7': 0.769027, '0.8': 0.752875, '0.9': 0.736786, '1.0': 0.727868} -> alpha 0.5 (tied: [0.5] )
+20:52:56 prep done; hash results/stage7_alpha.json before running hybrids

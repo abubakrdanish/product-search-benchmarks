@@ -1,0 +1,105 @@
+{
+ "criteria": "criteria/stage10_criteria.md (e313435b...)",
+ "label": "exploratory-with-prediction",
+ "started_utc": "2026-12-11T01:53:29Z",
+ "C8_check": {
+  "passed": true,
+  "tolerance": 1e-06,
+  "got_vs_stage2": {
+   "n": [
+    29844,
+    29844
+   ],
+   "brand": [
+    0.13212,
+    0.13212
+   ],
+   "model": [
+    0.025633,
+    0.025633
+   ],
+   "head": [
+    0.024628,
+    0.024628
+   ],
+   "torso": [
+    0.063798,
+    0.063798
+   ],
+   "tail": [
+    0.182382,
+    0.182382
+   ],
+   "unseen": [
+    0.729192,
+    0.729192
+   ],
+   "tail_or_unseen": [
+    0.911574,
+    0.911574
+   ],
+   "words_mean": [
+    3.898908,
+    3.898908
+   ]
+  },
+  "tables": {
+   "R-train_distinct_normalised_terms": 13373077,
+   "brand_lexicon_entries": 8215
+  }
+ },
+ "stage8_crosscheck_max_abs_diff": {
+  "R10-L1": 0.0,
+  "R10-D1": 0.0,
+  "C10-L1": 0.0,
+  "C10-D1": 0.0,
+  "hole-L1": 0.0
+ },
+ "finished_utc": "2026-12-11T01:53:41Z",
+ "seconds": 37.2,
+ "strata_sizes": {
+  "head": 269,
+  "torso": 568,
+  "tail": 1655,
+  "unseen": 6464,
+  "tail_or_unseen": 8119,
+  "words<=3": 4094,
+  "words>=4": 4862,
+  "model": 230,
+  "no_model": 8726,
+  "brand": 1194,
+  "no_brand": 7762
+ },
+ "tests": {
+  "S10a": {
+   "delta": 0.08372770341508137,
+   "ci": [
+    0.04584273015177034,
+    0.12252477765348925
+   ],
+   "p_raw": 0.00019998000199980003,
+   "p_holm": 0.0005999400059994001,
+   "verdict": "holds"
+  },
+  "S10b": {
+   "delta": -0.025814153585931893,
+   "ci": [
+    -0.04195614131919582,
+    -0.010227352115296063
+   ],
+   "p_raw": 0.001999800019998,
+   "p_holm": 0.003999600039996,
+   "verdict": "does not hold"
+  },
+  "S10c": {
+   "delta": 0.04097460550994508,
+   "ci": [
+    0.011682999550758655,
+    0.07142208776491196
+   ],
+   "p_raw": 0.0057994200579942,
+   "p_holm": 0.0057994200579942,
+   "verdict": "holds"
+  }
+ }
+}

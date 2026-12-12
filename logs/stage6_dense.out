@@ -1,0 +1,195 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10916.67it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+20:08:23 D1 reuse check wands: {'ids_identical_in_order': True, 'max_abs_diff_500': 2.682209014892578e-07, 'max_norm_dev_500': 1.1920928955078125e-07, 'ok': True}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 25724.00it/s]
+20:08:27 wands D1 Hole@10 0.134 [0.09166666666666666, 0.18000000000000002] (n=120, WANDS tuning fold)
+20:08:27 ENCODE D2 wands: 42,994 docs, 3 chunks (3 to do); estimate 3 min; total remaining incl. this ≈ 198 min
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 15958.85it/s]
+20:10:38   D2 wands chunk 1/3 132s
+20:11:42   D2 wands chunk 2/3 64s
+20:11:52   D2 wands chunk 3/3 10s
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 11256.25it/s]
+20:11:56 wands D2 Hole@10 0.154 [0.10833333333333334, 0.20416666666666664] (n=120, WANDS tuning fold)
+20:11:56 ENCODE D3 wands: 42,994 docs, 3 chunks (3 to do); estimate 1 min; total remaining incl. this ≈ 196 min
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 14999.42it/s]
+20:12:51   D3 wands chunk 1/3 54s
+20:13:10   D3 wands chunk 2/3 19s
+20:13:13   D3 wands chunk 3/3 3s
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 26948.62it/s]
+20:13:16 wands D3 Hole@10 0.147 [0.10250000000000001, 0.19416666666666668] (n=120, WANDS tuning fold)
+20:13:22 D1 reuse check esci: {'ids_identical_in_order': True, 'max_abs_diff_500': 3.0547380447387695e-07, 'max_norm_dev_500': 1.1920928955078125e-07, 'ok': True}
+20:14:05 esci D1 Hole@10 0.709 [0.703773727110317, 0.7148950424296562] (n=8956)
+20:14:05 ENCODE D2 esci: 482,105 docs, 25 chunks (25 to do); estimate 27 min; total remaining incl. this ≈ 181 min
+20:15:04   D2 esci chunk 1/25 60s
+20:16:01   D2 esci chunk 2/25 57s
+20:16:59   D2 esci chunk 3/25 58s
+20:17:58   D2 esci chunk 4/25 58s
+20:18:56   D2 esci chunk 5/25 58s
+20:19:50   D2 esci chunk 6/25 55s
+20:20:47   D2 esci chunk 7/25 57s
+20:21:45   D2 esci chunk 8/25 58s
+20:22:40   D2 esci chunk 9/25 55s
+20:23:37   D2 esci chunk 10/25 58s
+20:24:40   D2 esci chunk 11/25 62s
+20:25:43   D2 esci chunk 12/25 64s
+20:26:45   D2 esci chunk 13/25 62s
+20:27:45   D2 esci chunk 14/25 60s
+20:28:42   D2 esci chunk 15/25 57s
+20:29:38   D2 esci chunk 16/25 56s
+20:30:34   D2 esci chunk 17/25 56s
+20:31:35   D2 esci chunk 18/25 61s
+20:32:34   D2 esci chunk 19/25 59s
+20:33:30   D2 esci chunk 20/25 56s
+20:34:25   D2 esci chunk 21/25 55s
+20:35:22   D2 esci chunk 22/25 57s
+20:36:18   D2 esci chunk 23/25 56s
+20:37:18   D2 esci chunk 24/25 60s
+20:37:24   D2 esci chunk 25/25 6s
+20:38:17 esci D2 Hole@10 0.701 [0.695567217507816, 0.707402858418937] (n=8956)
+20:38:17 ENCODE D3 esci: 482,105 docs, 25 chunks (25 to do); estimate 8 min; total remaining incl. this ≈ 153 min
+20:38:36   D3 esci chunk 1/25 19s
+20:38:55   D3 esci chunk 2/25 18s
+20:39:13   D3 esci chunk 3/25 18s
+20:39:31   D3 esci chunk 4/25 19s
+20:39:50   D3 esci chunk 5/25 19s
+20:40:08   D3 esci chunk 6/25 17s
+20:40:26   D3 esci chunk 7/25 18s
+20:40:44   D3 esci chunk 8/25 18s
+20:41:01   D3 esci chunk 9/25 17s
+20:41:20   D3 esci chunk 10/25 18s
+20:41:39   D3 esci chunk 11/25 20s
+20:42:00   D3 esci chunk 12/25 20s
+20:42:19   D3 esci chunk 13/25 20s
+20:42:38   D3 esci chunk 14/25 19s
+20:42:56   D3 esci chunk 15/25 18s
+20:43:14   D3 esci chunk 16/25 18s
+20:43:32   D3 esci chunk 17/25 18s
+20:43:51   D3 esci chunk 18/25 19s
+20:44:10   D3 esci chunk 19/25 19s
+20:44:28   D3 esci chunk 20/25 18s
+20:44:45   D3 esci chunk 21/25 17s
+20:45:03   D3 esci chunk 22/25 18s
+20:45:21   D3 esci chunk 23/25 18s
+20:45:40   D3 esci chunk 24/25 19s
+20:45:42   D3 esci chunk 25/25 2s
+20:46:20 esci D3 Hole@10 0.727 [0.7210917262170612, 0.7321128293881196] (n=8956)
+20:46:31 D1 reuse check trec: {'ids_identical_in_order': True, 'max_abs_diff_500': 3.2782554626464844e-07, 'max_norm_dev_500': 1.1920928955078125e-07, 'ok': True}
+20:46:36 trec23 D1 Hole@10 0.046 [0.03010752688172043, 0.0639784946236559] (n=186)
+20:46:37 trec24 D1 Hole@10 0.131 [0.09125000000000001, 0.17375000000000002] (n=80)
+20:46:38 ENCODE D2 trec: 1,080,171 docs, 55 chunks (55 to do); estimate 53 min; total remaining incl. this ≈ 104 min
+20:47:54   D2 trec chunk 1/55 77s
+20:49:13   D2 trec chunk 2/55 79s
+20:50:29   D2 trec chunk 3/55 76s
+20:51:47   D2 trec chunk 4/55 79s
+20:53:05   D2 trec chunk 5/55 78s
+20:54:21   D2 trec chunk 6/55 76s
+20:55:38   D2 trec chunk 7/55 76s
+20:56:54   D2 trec chunk 8/55 76s
+20:58:10   D2 trec chunk 9/55 77s
+20:59:27   D2 trec chunk 10/55 76s
+21:00:42   D2 trec chunk 11/55 76s
+21:01:59   D2 trec chunk 12/55 77s
+21:03:15   D2 trec chunk 13/55 76s
+21:04:31   D2 trec chunk 14/55 77s
+21:05:48   D2 trec chunk 15/55 76s
+21:07:04   D2 trec chunk 16/55 76s
+21:08:21   D2 trec chunk 17/55 77s
+21:09:39   D2 trec chunk 18/55 79s
+21:10:58   D2 trec chunk 19/55 78s
+21:12:16   D2 trec chunk 20/55 78s
+21:13:35   D2 trec chunk 21/55 79s
+21:14:53   D2 trec chunk 22/55 78s
+21:16:11   D2 trec chunk 23/55 78s
+21:17:31   D2 trec chunk 24/55 80s
+21:18:48   D2 trec chunk 25/55 77s
+21:20:05   D2 trec chunk 26/55 77s
+21:21:21   D2 trec chunk 27/55 76s
+21:22:38   D2 trec chunk 28/55 76s
+21:23:54   D2 trec chunk 29/55 76s
+21:25:10   D2 trec chunk 30/55 76s
+21:26:27   D2 trec chunk 31/55 77s
+21:27:43   D2 trec chunk 32/55 76s
+21:29:00   D2 trec chunk 33/55 77s
+21:30:16   D2 trec chunk 34/55 76s
+21:31:33   D2 trec chunk 35/55 77s
+21:32:50   D2 trec chunk 36/55 77s
+21:34:07   D2 trec chunk 37/55 77s
+21:35:23   D2 trec chunk 38/55 77s
+21:36:40   D2 trec chunk 39/55 77s
+21:37:57   D2 trec chunk 40/55 77s
+21:39:14   D2 trec chunk 41/55 76s
+21:40:30   D2 trec chunk 42/55 77s
+21:41:47   D2 trec chunk 43/55 77s
+21:43:03   D2 trec chunk 44/55 76s
+21:44:20   D2 trec chunk 45/55 76s
+21:45:37   D2 trec chunk 46/55 77s
+21:46:54   D2 trec chunk 47/55 77s
+21:48:11   D2 trec chunk 48/55 77s
+21:49:29   D2 trec chunk 49/55 78s
+21:50:46   D2 trec chunk 50/55 77s
+21:52:02   D2 trec chunk 51/55 76s
+21:53:19   D2 trec chunk 52/55 77s
+21:54:36   D2 trec chunk 53/55 77s
+21:55:53   D2 trec chunk 54/55 77s
+21:55:54   D2 trec chunk 55/55 1s
+21:56:04 trec23 D2 Hole@10 0.080 [0.05860215053763441, 0.10483870967741936] (n=186)
+21:56:05 trec24 D2 Hole@10 0.015 [0.00625, 0.025] (n=80)
+21:56:06 ENCODE D3 trec: 1,080,171 docs, 55 chunks (55 to do); estimate 18 min; total remaining incl. this ≈ 21 min
+21:56:30   D3 trec chunk 1/55 25s
+21:56:55   D3 trec chunk 2/55 25s
+21:57:19   D3 trec chunk 3/55 25s
+21:57:44   D3 trec chunk 4/55 25s
+21:58:09   D3 trec chunk 5/55 25s
+21:58:34   D3 trec chunk 6/55 25s
+21:58:59   D3 trec chunk 7/55 25s
+21:59:24   D3 trec chunk 8/55 25s
+21:59:49   D3 trec chunk 9/55 25s
+22:00:14   D3 trec chunk 10/55 25s
+22:00:39   D3 trec chunk 11/55 25s
+22:01:04   D3 trec chunk 12/55 25s
+22:01:29   D3 trec chunk 13/55 25s
+22:01:54   D3 trec chunk 14/55 25s
+22:02:19   D3 trec chunk 15/55 25s
+22:02:43   D3 trec chunk 16/55 25s
+22:03:08   D3 trec chunk 17/55 25s
+22:03:33   D3 trec chunk 18/55 25s
+22:03:58   D3 trec chunk 19/55 25s
+22:04:23   D3 trec chunk 20/55 25s
+22:04:48   D3 trec chunk 21/55 25s
+22:05:13   D3 trec chunk 22/55 25s
+22:05:38   D3 trec chunk 23/55 25s
+22:06:03   D3 trec chunk 24/55 25s
+22:06:28   D3 trec chunk 25/55 25s
+22:06:52   D3 trec chunk 26/55 25s
+22:07:17   D3 trec chunk 27/55 25s
+22:07:42   D3 trec chunk 28/55 25s
+22:08:07   D3 trec chunk 29/55 25s
+22:08:32   D3 trec chunk 30/55 25s
+22:08:57   D3 trec chunk 31/55 25s
+22:09:22   D3 trec chunk 32/55 25s
+22:09:46   D3 trec chunk 33/55 25s
+22:10:11   D3 trec chunk 34/55 25s
+22:10:36   D3 trec chunk 35/55 25s
+22:11:01   D3 trec chunk 36/55 25s
+22:11:26   D3 trec chunk 37/55 25s
+22:11:51   D3 trec chunk 38/55 25s
+22:12:16   D3 trec chunk 39/55 25s
+22:12:41   D3 trec chunk 40/55 25s
+22:13:05   D3 trec chunk 41/55 25s
+22:13:30   D3 trec chunk 42/55 25s
+22:13:55   D3 trec chunk 43/55 25s
+22:14:20   D3 trec chunk 44/55 25s
+22:14:45   D3 trec chunk 45/55 25s
+22:15:09   D3 trec chunk 46/55 25s
+22:15:34   D3 trec chunk 47/55 25s
+22:15:59   D3 trec chunk 48/55 25s
+22:16:25   D3 trec chunk 49/55 25s
+22:16:50   D3 trec chunk 50/55 25s
+22:17:14   D3 trec chunk 51/55 25s
+22:17:39   D3 trec chunk 52/55 25s
+22:18:04   D3 trec chunk 53/55 25s
+22:18:29   D3 trec chunk 54/55 25s
+22:18:29   D3 trec chunk 55/55 0s
+22:18:36 trec23 D3 Hole@10 0.074 [0.05322580645161289, 0.09623655913978493] (n=186)
+22:18:37 trec24 D3 Hole@10 0.123 [0.0875, 0.16125] (n=80)
+22:18:37 Stage 6 done

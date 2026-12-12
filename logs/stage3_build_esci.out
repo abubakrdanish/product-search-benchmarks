@@ -1,0 +1,64 @@
+{'collection': 'esci', 'started_utc': '2026-12-08T07:07:42Z', 'n_docs': 482105, 'n_queries': {'esci': 8956}}
+2026-12-08 18:07:48,700 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:209) - Setting log level to INFO
+2026-12-08 18:07:48,701 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:212) - ============ Loading Index Configuration ============
+2026-12-08 18:07:48,701 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:213) - AbstractIndexer settings:
+2026-12-08 18:07:48,702 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:214) -  + DocumentCollection path: <repo>/data/derived/pyserini_input/esci
+2026-12-08 18:07:48,702 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:215) -  + CollectionClass: JsonCollection
+2026-12-08 18:07:48,702 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:216) -  + Index path: <repo>/indexes/bm25-esci
+2026-12-08 18:07:48,702 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:217) -  + Threads: 8
+2026-12-08 18:07:48,702 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:218) -  + Optimize (merge segments)? false
+2026-12-08 18:07:48,738 INFO  [main] index.IndexCollection (IndexCollection.java:240) - Using DefaultEnglishAnalyzer
+2026-12-08 18:07:48,738 INFO  [main] index.IndexCollection (IndexCollection.java:241) - Stemmer: porter
+2026-12-08 18:07:48,739 INFO  [main] index.IndexCollection (IndexCollection.java:242) - Keep stopwords? false
+2026-12-08 18:07:48,739 INFO  [main] index.IndexCollection (IndexCollection.java:243) - Stopwords file: null
+2026-12-08 18:07:48,790 INFO  [main] index.IndexCollection (IndexCollection.java:191) - IndexCollection settings:
+2026-12-08 18:07:48,790 INFO  [main] index.IndexCollection (IndexCollection.java:192) -  + Generator: DefaultLuceneDocumentGenerator
+2026-12-08 18:07:48,790 INFO  [main] index.IndexCollection (IndexCollection.java:193) -  + Language: en
+2026-12-08 18:07:48,790 INFO  [main] index.IndexCollection (IndexCollection.java:194) -  + Stemmer: porter
+2026-12-08 18:07:48,790 INFO  [main] index.IndexCollection (IndexCollection.java:195) -  + Keep stopwords? false
+2026-12-08 18:07:48,791 INFO  [main] index.IndexCollection (IndexCollection.java:196) -  + Stopwords: null
+2026-12-08 18:07:48,791 INFO  [main] index.IndexCollection (IndexCollection.java:197) -  + Store positions? false
+2026-12-08 18:07:48,791 INFO  [main] index.IndexCollection (IndexCollection.java:198) -  + Store docvectors? false
+2026-12-08 18:07:48,791 INFO  [main] index.IndexCollection (IndexCollection.java:199) -  + Store document "contents" field? false
+2026-12-08 18:07:48,791 INFO  [main] index.IndexCollection (IndexCollection.java:200) -  + Store document "raw" field? false
+2026-12-08 18:07:48,791 INFO  [main] index.IndexCollection (IndexCollection.java:201) -  + Additional fields to index: []
+2026-12-08 18:07:48,791 INFO  [main] index.IndexCollection (IndexCollection.java:202) -  + Whitelist: null
+2026-12-08 18:07:48,791 INFO  [main] index.IndexCollection (IndexCollection.java:203) -  + Pretokenized?: false
+2026-12-08 18:07:48,791 INFO  [main] index.IndexCollection (IndexCollection.java:204) -  + Codec: Lucene104
+2026-12-08 18:07:48,791 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:242) - ============ Indexing Collection ============
+2026-12-08 18:07:48,792 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:251) - Thread pool with 8 threads initialized.
+2026-12-08 18:07:48,792 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:252) - 1 file found in <repo>/data/derived/pyserini_input/esci
+2026-12-08 18:07:48,792 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:253) - Starting to index...
+2026-12-08 18:07:57,086 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:293) - Indexing Complete! 482,105 documents indexed
+2026-12-08 18:07:57,086 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:294) - ============ Final Counter Values ============
+2026-12-08 18:07:57,087 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:295) - indexed:          482,105
+2026-12-08 18:07:57,087 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:296) - unindexable:            0
+2026-12-08 18:07:57,087 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:297) - empty:                  0
+2026-12-08 18:07:57,087 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:298) - skipped:                0
+2026-12-08 18:07:57,087 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:299) - errors:                 0
+2026-12-08 18:07:57,089 INFO  [main] index.AbstractIndexer (AbstractIndexer.java:302) - Total 482,105 documents indexed in 00:00:08
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 11106.82it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10228.13it/s]
+{
+ "collection": "esci",
+ "started_utc": "2026-12-08T07:07:42Z",
+ "n_docs": 482105,
+ "n_queries": {
+  "esci": 8956
+ },
+ "bm25_index_s": 9.7,
+ "bm25_search_esci_s": 5.8,
+ "dense": {
+  "model": "sentence-transformers/all-MiniLM-L12-v2",
+  "device": "mps",
+  "max_seq_length": 128
+ },
+ "dense_encode_s": 841.8,
+ "mps_cpu_check_esci": {
+  "share_queries_all_within_1e-4": 1.0,
+  "max_abs_diff": 8.344650268554688e-07
+ },
+ "dense_search_esci_s": 31.7,
+ "finished_utc": "2026-12-08T07:22:54Z"
+}

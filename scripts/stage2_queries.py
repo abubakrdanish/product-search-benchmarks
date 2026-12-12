@@ -334,7 +334,7 @@ results["R-test"]["demand_coverage_480"] = demand_coverage(r_test, r_occ)
 rng_x = np.random.default_rng(SEED)
 if HOMEDEPOT:
     out = {"written_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "criteria": "criteria/stage2_criteria.md",
-           "note": "Home Depot train search terms (unique, 11,795). Licence text not yet quoted in docs/legal.md: not for publication until it is.",
+           "note": "Home Depot train search terms (unique). Local side check only: excluded from the project because the data-use rules could not be confirmed (docs/legal.md).",
            "results": {k: {kk: vv for kk, vv in v.items() if kk != "_F"} for k, v in results.items()}}
     (ROOT / "results/stage2_homedepot.json").write_text(json.dumps(out, indent=1))
     print(json.dumps({k: v.get("n_material") for k, v in out["results"].items()}))

@@ -1,0 +1,297 @@
+{
+ "written_utc": "2026-12-12T12:21:28Z",
+ "criteria": "criteria/stage3_criteria.md",
+ "systems": {
+  "bm25": "L1, Pyserini BM25 k1 0.9 b 0.4, title + description",
+  "dense": "D1, all-MiniLM-L12-v2 (a50ef00143), exact cosine"
+ },
+ "convention": "hole@10_div10 = unjudged in the top 10 / 10 (owner's convention, 2026-12-11; used in the README). hole@10_div_returned = unjudged / results returned, a query with none counted as 1.0 (the original Stage 3 computation, quoted in PREREGISTRATION.md section 1).",
+ "bootstrap": "95% percentile, 10,000 resamples over queries, seed 20261208; differences paired by query",
+ "check": "hole@10_div_returned and its CI reproduce the local results/stage3_holes.json exactly",
+ "collections": {
+  "wands": {
+   "n_queries": 480,
+   "bm25": {
+    "hole@10_div10": 0.19125,
+    "ci_div10": [
+     0.16604166666666667,
+     0.21729166666666666
+    ],
+    "hole@10_div_returned": 0.19333333333333333,
+    "ci_div_returned": [
+     0.16791666666666666,
+     0.21937500000000001
+    ],
+    "queries_with_fewer_than_10_results": 2,
+    "queries_with_no_results": 1,
+    "queries_by_unjudged_count_0_to_10": [
+     250,
+     57,
+     52,
+     14,
+     24,
+     15,
+     13,
+     16,
+     12,
+     12,
+     15
+    ]
+   },
+   "dense": {
+    "hole@10_div10": 0.1720833333333333,
+    "ci_div10": [
+     0.14791666666666667,
+     0.19645833333333335
+    ],
+    "hole@10_div_returned": 0.1720833333333333,
+    "ci_div_returned": [
+     0.14791666666666667,
+     0.19645833333333335
+    ],
+    "queries_with_fewer_than_10_results": 0,
+    "queries_with_no_results": 0,
+    "queries_by_unjudged_count_0_to_10": [
+     270,
+     51,
+     35,
+     30,
+     21,
+     21,
+     9,
+     12,
+     7,
+     8,
+     16
+    ]
+   },
+   "dense_minus_bm25_div10": {
+    "diff": -0.01916666666666667,
+    "ci": [
+     -0.04000000000000001,
+     0.0020833333333333307
+    ]
+   },
+   "dense_minus_bm25_div_returned": {
+    "diff": -0.021249999999999998,
+    "ci": [
+     -0.041874999999999996,
+     -0.000416666666666667
+    ]
+   }
+  },
+  "esci": {
+   "n_queries": 8956,
+   "bm25": {
+    "hole@10_div10": 0.664805716837874,
+    "ci_div10": [
+     0.6585305940151853,
+     0.6711704443948191
+    ],
+    "hole@10_div_returned": 0.671567300807475,
+    "ci_div_returned": [
+     0.6652958323142418,
+     0.6777612097857604
+    ],
+    "queries_with_fewer_than_10_results": 147,
+    "queries_with_no_results": 41,
+    "queries_by_unjudged_count_0_to_10": [
+     485,
+     332,
+     375,
+     428,
+     568,
+     651,
+     802,
+     936,
+     1087,
+     1333,
+     1959
+    ]
+   },
+   "dense": {
+    "hole@10_div10": 0.7092898615453328,
+    "ci_div10": [
+     0.703773727110317,
+     0.7148950424296562
+    ],
+    "hole@10_div_returned": 0.7092898615453328,
+    "ci_div_returned": [
+     0.703773727110317,
+     0.7148950424296562
+    ],
+    "queries_with_fewer_than_10_results": 0,
+    "queries_with_no_results": 0,
+    "queries_by_unjudged_count_0_to_10": [
+     229,
+     258,
+     309,
+     389,
+     505,
+     650,
+     752,
+     1001,
+     1220,
+     1498,
+     2145
+    ]
+   },
+   "dense_minus_bm25_div10": {
+    "diff": 0.044484144707458685,
+    "ci": [
+     0.03939230683340777,
+     0.04958686913800804
+    ]
+   },
+   "dense_minus_bm25_div_returned": {
+    "diff": 0.03772256073785775,
+    "ci": [
+     0.03285617139702389,
+     0.04272649420978753
+    ]
+   }
+  },
+  "trec23": {
+   "n_queries": 186,
+   "bm25": {
+    "hole@10_div10": 0.004301075268817204,
+    "ci_div10": [
+     0.001075268817204301,
+     0.008064516129032258
+    ],
+    "hole@10_div_returned": 0.004301075268817204,
+    "ci_div_returned": [
+     0.001075268817204301,
+     0.008064516129032258
+    ],
+    "queries_with_fewer_than_10_results": 0,
+    "queries_with_no_results": 0,
+    "queries_by_unjudged_count_0_to_10": [
+     180,
+     4,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "dense": {
+    "hole@10_div10": 0.046236559139784944,
+    "ci_div10": [
+     0.03010752688172043,
+     0.0639784946236559
+    ],
+    "hole@10_div_returned": 0.046236559139784944,
+    "ci_div_returned": [
+     0.03010752688172043,
+     0.0639784946236559
+    ],
+    "queries_with_fewer_than_10_results": 0,
+    "queries_with_no_results": 0,
+    "queries_by_unjudged_count_0_to_10": [
+     150,
+     11,
+     13,
+     7,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "dense_minus_bm25_div10": {
+    "diff": 0.041935483870967745,
+    "ci": [
+     0.02580645161290323,
+     0.059677419354838716
+    ]
+   },
+   "dense_minus_bm25_div_returned": {
+    "diff": 0.041935483870967745,
+    "ci": [
+     0.02580645161290323,
+     0.059677419354838716
+    ]
+   }
+  },
+  "trec24": {
+   "n_queries": 80,
+   "bm25": {
+    "hole@10_div10": 0.0,
+    "ci_div10": [
+     0.0,
+     0.0
+    ],
+    "hole@10_div_returned": 0.0,
+    "ci_div_returned": [
+     0.0,
+     0.0
+    ],
+    "queries_with_fewer_than_10_results": 0,
+    "queries_with_no_results": 0,
+    "queries_by_unjudged_count_0_to_10": [
+     80,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "dense": {
+    "hole@10_div10": 0.13125,
+    "ci_div10": [
+     0.09125000000000001,
+     0.17375000000000002
+    ],
+    "hole@10_div_returned": 0.13125,
+    "ci_div_returned": [
+     0.09125000000000001,
+     0.17375000000000002
+    ],
+    "queries_with_fewer_than_10_results": 0,
+    "queries_with_no_results": 0,
+    "queries_by_unjudged_count_0_to_10": [
+     38,
+     19,
+     9,
+     3,
+     5,
+     2,
+     1,
+     1,
+     2,
+     0,
+     0
+    ]
+   },
+   "dense_minus_bm25_div10": {
+    "diff": 0.13125,
+    "ci": [
+     0.09125000000000001,
+     0.17375000000000002
+    ]
+   },
+   "dense_minus_bm25_div_returned": {
+    "diff": 0.13125,
+    "ci": [
+     0.09125000000000001,
+     0.17375000000000002
+    ]
+   }
+  }
+ }
+}

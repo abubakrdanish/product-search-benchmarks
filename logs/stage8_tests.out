@@ -1,0 +1,24 @@
+{'WANDS-test': 359, 'WANDS-test_excluded_no_positive': ['366'], 'ESCI': 8956, 'TREC23': 186, 'TREC24': 80}
+{'S-rand_queries_kept_all_lt16': 6, 'S-rand_queries_no_positive': 4, 'S-pool1_queries_no_positive': 14, 'S-pool1_mean_judgments_kept': 12.406685236768801}
+scored L1
+scored L2
+scored D1
+scored D2
+scored D3
+scored H-RRF-D1
+scored H-RRF-D2
+scored H-RRF-D3
+scored H-WSF-D1
+scored H-WSF-D2
+scored H-WSF-D3
+H1 0.26717 1.0 flip not detected
+H2a 0.0002 0.002 does not hold (flip not detected)
+H2b 0.0002 0.002 does not hold (flip not detected)
+H3a 1.0 1.0 flip not detected
+H3b 1.0 1.0 flip not detected
+H4 0.00039 0.002 holds
+H5a 0.0002 0.002 holds (direction seen before testing)
+H5b 0.0002 0.002 holds (direction seen before testing)
+H6a 0.91231 1.0 does not hold
+H6b 0.0001 0.0011 holds
+H6c 0.0002 0.002 holds

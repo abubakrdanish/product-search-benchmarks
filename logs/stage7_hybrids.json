@@ -1,0 +1,12 @@
+{
+ "started_utc": "2026-12-10T09:53:06Z",
+ "criteria": "criteria/stage7_criteria.md",
+ "alpha": {
+  "D1": 0.6,
+  "D2": 0.5,
+  "D3": 0.5
+ },
+ "alpha_sha256": "f701f0cc38adc0a71fdad37ed53a46d77f62096c7132e358c315d5b016174ab1",
+ "hybrid_runs_written": 36,
+ "finished_utc": "2026-12-10T09:53:13Z"
+}

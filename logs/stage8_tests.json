@@ -1,0 +1,21 @@
+{
+ "criteria": "criteria/stage8_criteria.md v2 (7f871e77...)",
+ "started_utc": "2026-12-10T11:14:11Z",
+ "n": {
+  "WANDS-test": 359,
+  "WANDS-test_excluded_no_positive": [
+   "366"
+  ],
+  "ESCI": 8956,
+  "TREC23": 186,
+  "TREC24": 80
+ },
+ "sparsify": {
+  "S-rand_queries_kept_all_lt16": 6,
+  "S-rand_queries_no_positive": 4,
+  "S-pool1_queries_no_positive": 14,
+  "S-pool1_mean_judgments_kept": 12.406685236768801
+ },
+ "finished_utc": "2026-12-10T11:14:38Z",
+ "seconds": 27.5
+}
