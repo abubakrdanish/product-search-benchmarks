@@ -1,0 +1,711 @@
+{
+ "written_utc": "2026-12-12T10:55:52Z",
+ "criteria": "criteria/stage11_criteria.md (5f8009e0...)",
+ "note": "Operational only. Latency is from one machine, one process, one query at a time: indicative only.",
+ "machine": {
+  "chip": "Apple M4",
+  "performance_cores": 4,
+  "efficiency_cores": 6,
+  "ram_gb": 24.0,
+  "macos": "27.2.1 (26B131)",
+  "python": "3.12.6",
+  "torch": "2.15.0",
+  "numpy": "2.5.5",
+  "sentence_transformers": "6.3.0",
+  "pyserini": "2.5.0",
+  "jdk": "openjdk version \"21.0.13.1\" 2026-11-17 LTS",
+  "torch_threads": 4,
+  "mps_available": true
+ },
+ "preconditions_start": {
+  "checks": {
+   "ac_power": true,
+   "low_power_mode_off": true,
+   "load1_below_2": true,
+   "no_project_processes": true
+  },
+  "project_processes_found": [],
+  "load1": 1.64,
+  "power_line": "Now drawing from 'AC Power'",
+  "top5": [
+   {
+    "process": "Python",
+    "cpu_pct": 58.7
+   },
+   {
+    "process": "xprotectd",
+    "cpu_pct": 19.0
+   },
+   {
+    "process": "sysmond",
+    "cpu_pct": 6.8
+   },
+   {
+    "process": "WindowServer",
+    "cpu_pct": 5.1
+   },
+   {
+    "process": "notifyd",
+    "cpu_pct": 0.7
+   }
+  ]
+ },
+ "preconditions_end": {
+  "checks": {
+   "ac_power": true,
+   "low_power_mode_off": true,
+   "load1_below_2": true,
+   "no_project_processes": true
+  },
+  "project_processes_found": [],
+  "load1": 1.24,
+  "power_line": "Now drawing from 'AC Power'",
+  "top5": [
+   {
+    "process": "Python",
+    "cpu_pct": 53.0
+   },
+   {
+    "process": "sysmond",
+    "cpu_pct": 4.9
+   },
+   {
+    "process": "WindowServer",
+    "cpu_pct": 3.6
+   },
+   {
+    "process": "Terminal",
+    "cpu_pct": 0.5
+   },
+   {
+    "process": "notifyd",
+    "cpu_pct": 0.3
+   }
+  ]
+ },
+ "queries": {
+  "esci_timed": 1000,
+  "esci_warmup": 50,
+  "trec_timed": 266,
+  "esci_sample_sha256": "de1eaf9cfb6f57c8c04ecc3a6714df1b6e5fe97132d61841bf9c665428b0c236"
+ },
+ "results": {
+  "weights": {
+   "D1": {
+    "file": "model.safetensors",
+    "bytes": 133466304
+   },
+   "D2": {
+    "file": "model.safetensors",
+    "bytes": 265462608
+   },
+   "D3": {
+    "file": "model.safetensors",
+    "bytes": 90868376
+   }
+  },
+  "esci": {
+   "D1": {
+    "size_bytes": 740513408,
+    "build": {
+     "s": 841.8,
+     "source": "reused Stage 3 embeddings; time is the Stage 3 encode (not under nice)"
+    },
+    "latency_cpu": {
+     "n_queries": 1000,
+     "median_ms": 20.8098545,
+     "p95_ms": 21.984597299999997,
+     "mean_ms": 20.795612307000003,
+     "repeat_medians_ms": [
+      20.8283755,
+      20.789292000000003,
+      20.768438
+     ],
+     "identical_to_run_file_share": 0.955
+    },
+    "latency_mps": {
+     "n_queries": 1000,
+     "median_ms": 14.607395499999999,
+     "p95_ms": 14.96804375,
+     "mean_ms": 14.631362587,
+     "repeat_medians_ms": [
+      14.593021,
+      14.626978999999999,
+      14.638917
+     ],
+     "identical_to_run_file_share": 0.958
+    }
+   },
+   "D2": {
+    "size_bytes": 1481029760,
+    "build": {
+     "s": 1399.23,
+     "source": "encoded in Stage 6 under nice -n 10"
+    },
+    "latency_cpu": {
+     "n_queries": 1000,
+     "median_ms": 36.1003125,
+     "p95_ms": 37.48245385,
+     "mean_ms": 35.969651367,
+     "repeat_medians_ms": [
+      36.0282085,
+      36.076771,
+      36.077895999999996
+     ],
+     "identical_to_run_file_share": 0.882
+    },
+    "latency_mps": {
+     "n_queries": 1000,
+     "median_ms": 19.9619375,
+     "p95_ms": 20.8931024,
+     "mean_ms": 20.074099014999998,
+     "repeat_medians_ms": [
+      19.9588955,
+      19.9559165,
+      19.963271
+     ],
+     "identical_to_run_file_share": 0.882
+    }
+   },
+   "D3": {
+    "size_bytes": 740516480,
+    "build": {
+     "s": 444.64,
+     "source": "encoded in Stage 6 under nice -n 10"
+    },
+    "latency_cpu": {
+     "n_queries": 1000,
+     "median_ms": 17.3535415,
+     "p95_ms": 18.5608479,
+     "mean_ms": 17.328377132,
+     "repeat_medians_ms": [
+      17.338354000000002,
+      17.341583999999997,
+      17.3390415
+     ],
+     "identical_to_run_file_share": 0.963
+    },
+    "latency_mps": {
+     "n_queries": 1000,
+     "median_ms": 12.462333,
+     "p95_ms": 12.6233548,
+     "mean_ms": 12.363832559,
+     "repeat_medians_ms": [
+      12.408312500000001,
+      12.469479,
+      12.4638955
+     ],
+     "identical_to_run_file_share": 0.966
+    }
+   },
+   "L1": {
+    "size_bytes": 55657345,
+    "build": {
+     "s": 9.7,
+     "source": "Stage 3 build log"
+    },
+    "latency_cpu": {
+     "n_queries": 1000,
+     "median_ms": 0.8548335,
+     "p95_ms": 1.1696624999999998,
+     "mean_ms": 0.859969183,
+     "repeat_medians_ms": [
+      0.979771,
+      0.85175,
+      0.836542
+     ],
+     "identical_to_run_file_share": 1.0
+    }
+   },
+   "L2": {
+    "size_bytes": 27672676,
+    "build": {
+     "s": 4.0,
+     "source": "Stage 7 prep log"
+    },
+    "latency_cpu": {
+     "n_queries": 1000,
+     "median_ms": 0.795542,
+     "p95_ms": 1.0235940499999998,
+     "mean_ms": 0.7879300340000001,
+     "repeat_medians_ms": [
+      0.793833,
+      0.791979,
+      0.8017704999999999
+     ],
+     "identical_to_run_file_share": 1.0
+    }
+   },
+   "H-RRF-D1": {
+    "size_bytes": 796170753,
+    "build": {
+     "s": 851.5,
+     "source": "L1 (Stage 3 build log) + D1 (reused Stage 3 embeddings; time is the Stage 3 encode (not under nice))"
+    },
+    "latency_cpu": {
+     "n_queries": 1000,
+     "median_ms": 22.2477295,
+     "p95_ms": 23.569304449999997,
+     "mean_ms": 22.234421338,
+     "repeat_medians_ms": [
+      22.240562500000003,
+      22.1976875,
+      22.274854
+     ],
+     "identical_to_run_file_share": 0.969
+    }
+   },
+   "H-WSF-D1": {
+    "size_bytes": 796170753,
+    "build": {
+     "s": 851.5,
+     "source": "L1 (Stage 3 build log) + D1 (reused Stage 3 embeddings; time is the Stage 3 encode (not under nice))"
+    },
+    "latency_cpu": {
+     "n_queries": 1000,
+     "median_ms": 22.359146,
+     "p95_ms": 23.712566350000003,
+     "mean_ms": 22.334977153,
+     "repeat_medians_ms": [
+      22.2585625,
+      22.353729,
+      22.461771
+     ],
+     "identical_to_run_file_share": 0.964
+    }
+   },
+   "H-RRF-D2": {
+    "size_bytes": 1536687105,
+    "build": {
+     "s": 1408.93,
+     "source": "L1 (Stage 3 build log) + D2 (encoded in Stage 6 under nice -n 10)"
+    },
+    "latency_cpu": {
+     "n_queries": 1000,
+     "median_ms": 37.245104,
+     "p95_ms": 38.6278024,
+     "mean_ms": 37.111755138,
+     "repeat_medians_ms": [
+      37.2685,
+      37.2112915,
+      37.217146
+     ],
+     "identical_to_run_file_share": 0.949
+    }
+   },
+   "H-WSF-D2": {
+    "size_bytes": 1536687105,
+    "build": {
+     "s": 1408.93,
+     "source": "L1 (Stage 3 build log) + D2 (encoded in Stage 6 under nice -n 10)"
+    },
+    "latency_cpu": {
+     "n_queries": 1000,
+     "median_ms": 37.3425205,
+     "p95_ms": 38.721991349999996,
+     "mean_ms": 37.197011059,
+     "repeat_medians_ms": [
+      37.303833499999996,
+      37.366479,
+      37.3422705
+     ],
+     "identical_to_run_file_share": 0.924
+    }
+   },
+   "H-RRF-D3": {
+    "size_bytes": 796173825,
+    "build": {
+     "s": 454.34,
+     "source": "L1 (Stage 3 build log) + D3 (encoded in Stage 6 under nice -n 10)"
+    },
+    "latency_cpu": {
+     "n_queries": 1000,
+     "median_ms": 18.5108125,
+     "p95_ms": 19.759433950000002,
+     "mean_ms": 18.462432688,
+     "repeat_medians_ms": [
+      18.465291999999998,
+      18.4958745,
+      18.495333000000002
+     ],
+     "identical_to_run_file_share": 0.978
+    }
+   },
+   "H-WSF-D3": {
+    "size_bytes": 796173825,
+    "build": {
+     "s": 454.34,
+     "source": "L1 (Stage 3 build log) + D3 (encoded in Stage 6 under nice -n 10)"
+    },
+    "latency_cpu": {
+     "n_queries": 1000,
+     "median_ms": 18.526708499999998,
+     "p95_ms": 19.8085503,
+     "mean_ms": 18.531185633,
+     "repeat_medians_ms": [
+      18.5287295,
+      18.543604000000002,
+      18.547375000000002
+     ],
+     "identical_to_run_file_share": 0.978
+    }
+   },
+   "_load_s": {
+    "bm25_both_s": 0.1,
+    "D1_cpu_s": 1.47,
+    "D2_cpu_s": 1.33,
+    "D3_cpu_s": 1.51,
+    "D1_mps_s": 1.26,
+    "D2_mps_s": 1.35,
+    "D3_mps_s": 1.32
+   }
+  },
+  "trec": {
+   "D1": {
+    "size_bytes": 1659142784,
+    "build": {
+     "s": 2502.6,
+     "source": "reused Stage 3 embeddings; time is the Stage 3 encode (not under nice)"
+    },
+    "latency_cpu": {
+     "n_queries": 266,
+     "median_ms": 38.534229499999995,
+     "p95_ms": 40.7476035,
+     "mean_ms": 38.14996913909774,
+     "repeat_medians_ms": [
+      38.6462715,
+      38.3572295,
+      38.376583499999995
+     ],
+     "identical_to_run_file_share": 0.981203007518797
+    },
+    "latency_mps": {
+     "n_queries": 266,
+     "median_ms": 24.2232085,
+     "p95_ms": 24.93120825,
+     "mean_ms": 24.204133939849626,
+     "repeat_medians_ms": [
+      24.2161665,
+      24.237603999999997,
+      24.2140415
+     ],
+     "identical_to_run_file_share": 0.9849624060150376
+    }
+   },
+   "D2": {
+    "size_bytes": 3318292352,
+    "build": {
+     "s": 4155.58,
+     "source": "encoded in Stage 6 under nice -n 10"
+    },
+    "latency_cpu": {
+     "n_queries": 266,
+     "median_ms": 65.113146,
+     "p95_ms": 67.95820875,
+     "mean_ms": 64.94312860150376,
+     "repeat_medians_ms": [
+      65.623854,
+      64.92595850000001,
+      65.0616455
+     ],
+     "identical_to_run_file_share": 0.9473684210526315
+    },
+    "latency_mps": {
+     "n_queries": 266,
+     "median_ms": 38.260062,
+     "p95_ms": 39.69124975,
+     "mean_ms": 38.4776392706767,
+     "repeat_medians_ms": [
+      38.252271,
+      38.250938000000005,
+      38.5785005
+     ],
+     "identical_to_run_file_share": 0.9398496240601504
+    }
+   },
+   "D3": {
+    "size_bytes": 1659149696,
+    "build": {
+     "s": 1343.04,
+     "source": "encoded in Stage 6 under nice -n 10"
+    },
+    "latency_cpu": {
+     "n_queries": 266,
+     "median_ms": 34.0864165,
+     "p95_ms": 36.84242675,
+     "mean_ms": 33.90769330827068,
+     "repeat_medians_ms": [
+      34.186,
+      33.925875000000005,
+      33.891604
+     ],
+     "identical_to_run_file_share": 0.981203007518797
+    },
+    "latency_mps": {
+     "n_queries": 266,
+     "median_ms": 21.595937499999998,
+     "p95_ms": 22.09890575,
+     "mean_ms": 21.594973330827067,
+     "repeat_medians_ms": [
+      21.5823955,
+      21.6065835,
+      21.720374999999997
+     ],
+     "identical_to_run_file_share": 0.981203007518797
+    }
+   },
+   "L1": {
+    "size_bytes": 187318636,
+    "build": {
+     "s": null,
+     "source": "not recorded (not rebuilt, criteria C8)"
+    },
+    "latency_cpu": {
+     "n_queries": 266,
+     "median_ms": 1.5186875,
+     "p95_ms": 2.87143775,
+     "mean_ms": 1.6297445037593983,
+     "repeat_medians_ms": [
+      2.3082915,
+      1.517417,
+      1.5091875
+     ],
+     "identical_to_run_file_share": 1.0
+    }
+   },
+   "L2": {
+    "size_bytes": 47313048,
+    "build": {
+     "s": 6.9,
+     "source": "Stage 7 prep log"
+    },
+    "latency_cpu": {
+     "n_queries": 266,
+     "median_ms": 1.2817705,
+     "p95_ms": 2.08156225,
+     "mean_ms": 1.334018665413534,
+     "repeat_medians_ms": [
+      1.485271,
+      1.2817705,
+      1.2785834999999999
+     ],
+     "identical_to_run_file_share": 1.0
+    }
+   },
+   "_load_s": {
+    "bm25_both_s": 0.01,
+    "D1_cpu_s": 1.94,
+    "D2_cpu_s": 2.99,
+    "D3_cpu_s": 2.01,
+    "D1_mps_s": 1.46,
+    "D2_mps_s": 1.47,
+    "D3_mps_s": 1.51
+   }
+  }
+ },
+ "agreement": {
+  "note": "untimed re-generation with the stage11_cost.py retrieval code; compared with the Stage 3/6/7 run files",
+  "esci": {
+   "D1/cpu": {
+    "n_queries": 1000,
+    "identical_top100_share": 0.955,
+    "identical_top10_share": 0.991,
+    "n_differing": 45,
+    "first_diff_rank_lowest": 1,
+    "first_diff_rank_median": 33.0,
+    "first_diff_rank_le10": 9,
+    "timed_run_top100_share": 0.955,
+    "matches_timed_run": true
+   },
+   "H-RRF-D1/cpu": {
+    "n_queries": 1000,
+    "identical_top100_share": 0.969,
+    "identical_top10_share": 0.997,
+    "n_differing": 31,
+    "first_diff_rank_lowest": 5,
+    "first_diff_rank_median": 42.0,
+    "first_diff_rank_le10": 3,
+    "timed_run_top100_share": 0.969,
+    "matches_timed_run": true
+   },
+   "H-WSF-D1/cpu": {
+    "n_queries": 1000,
+    "identical_top100_share": 0.964,
+    "identical_top10_share": 0.992,
+    "n_differing": 36,
+    "first_diff_rank_lowest": 1,
+    "first_diff_rank_median": 44.5,
+    "first_diff_rank_le10": 8,
+    "timed_run_top100_share": 0.964,
+    "matches_timed_run": true
+   },
+   "D1/mps": {
+    "n_queries": 1000,
+    "identical_top100_share": 0.958,
+    "identical_top10_share": 0.99,
+    "n_differing": 42,
+    "first_diff_rank_lowest": 1,
+    "first_diff_rank_median": 38.5,
+    "first_diff_rank_le10": 10,
+    "timed_run_top100_share": 0.958,
+    "matches_timed_run": true
+   },
+   "D2/cpu": {
+    "n_queries": 1000,
+    "identical_top100_share": 0.882,
+    "identical_top10_share": 0.991,
+    "n_differing": 118,
+    "first_diff_rank_lowest": 1,
+    "first_diff_rank_median": 70.5,
+    "first_diff_rank_le10": 9,
+    "timed_run_top100_share": 0.882,
+    "matches_timed_run": true
+   },
+   "H-RRF-D2/cpu": {
+    "n_queries": 1000,
+    "identical_top100_share": 0.949,
+    "identical_top10_share": 1.0,
+    "n_differing": 51,
+    "first_diff_rank_lowest": 11,
+    "first_diff_rank_median": 54.0,
+    "first_diff_rank_le10": 0,
+    "timed_run_top100_share": 0.949,
+    "matches_timed_run": true
+   },
+   "H-WSF-D2/cpu": {
+    "n_queries": 1000,
+    "identical_top100_share": 0.924,
+    "identical_top10_share": 0.996,
+    "n_differing": 76,
+    "first_diff_rank_lowest": 3,
+    "first_diff_rank_median": 61.0,
+    "first_diff_rank_le10": 4,
+    "timed_run_top100_share": 0.924,
+    "matches_timed_run": true
+   },
+   "D2/mps": {
+    "n_queries": 1000,
+    "identical_top100_share": 0.882,
+    "identical_top10_share": 0.988,
+    "n_differing": 118,
+    "first_diff_rank_lowest": 1,
+    "first_diff_rank_median": 65.5,
+    "first_diff_rank_le10": 12,
+    "timed_run_top100_share": 0.882,
+    "matches_timed_run": true
+   },
+   "D3/cpu": {
+    "n_queries": 1000,
+    "identical_top100_share": 0.963,
+    "identical_top10_share": 0.994,
+    "n_differing": 37,
+    "first_diff_rank_lowest": 1,
+    "first_diff_rank_median": 48.0,
+    "first_diff_rank_le10": 6,
+    "timed_run_top100_share": 0.963,
+    "matches_timed_run": true
+   },
+   "H-RRF-D3/cpu": {
+    "n_queries": 1000,
+    "identical_top100_share": 0.978,
+    "identical_top10_share": 0.996,
+    "n_differing": 22,
+    "first_diff_rank_lowest": 6,
+    "first_diff_rank_median": 37.0,
+    "first_diff_rank_le10": 4,
+    "timed_run_top100_share": 0.978,
+    "matches_timed_run": true
+   },
+   "H-WSF-D3/cpu": {
+    "n_queries": 1000,
+    "identical_top100_share": 0.978,
+    "identical_top10_share": 0.996,
+    "n_differing": 22,
+    "first_diff_rank_lowest": 1,
+    "first_diff_rank_median": 36.5,
+    "first_diff_rank_le10": 4,
+    "timed_run_top100_share": 0.978,
+    "matches_timed_run": true
+   },
+   "D3/mps": {
+    "n_queries": 1000,
+    "identical_top100_share": 0.966,
+    "identical_top10_share": 0.994,
+    "n_differing": 34,
+    "first_diff_rank_lowest": 1,
+    "first_diff_rank_median": 59.5,
+    "first_diff_rank_le10": 6,
+    "timed_run_top100_share": 0.966,
+    "matches_timed_run": true
+   }
+  },
+  "trec": {
+   "D1/cpu": {
+    "n_queries": 266,
+    "identical_top100_share": 0.981203007518797,
+    "identical_top10_share": 1.0,
+    "n_differing": 5,
+    "first_diff_rank_lowest": 45,
+    "first_diff_rank_median": 95.0,
+    "first_diff_rank_le10": 0,
+    "timed_run_top100_share": 0.981203007518797,
+    "matches_timed_run": true
+   },
+   "D1/mps": {
+    "n_queries": 266,
+    "identical_top100_share": 0.9849624060150376,
+    "identical_top10_share": 1.0,
+    "n_differing": 4,
+    "first_diff_rank_lowest": 45,
+    "first_diff_rank_median": 95.5,
+    "first_diff_rank_le10": 0,
+    "timed_run_top100_share": 0.9849624060150376,
+    "matches_timed_run": true
+   },
+   "D2/cpu": {
+    "n_queries": 266,
+    "identical_top100_share": 0.9473684210526315,
+    "identical_top10_share": 0.9924812030075187,
+    "n_differing": 14,
+    "first_diff_rank_lowest": 2,
+    "first_diff_rank_median": 63.5,
+    "first_diff_rank_le10": 2,
+    "timed_run_top100_share": 0.9473684210526315,
+    "matches_timed_run": true
+   },
+   "D2/mps": {
+    "n_queries": 266,
+    "identical_top100_share": 0.9398496240601504,
+    "identical_top10_share": 0.9924812030075187,
+    "n_differing": 16,
+    "first_diff_rank_lowest": 2,
+    "first_diff_rank_median": 63.5,
+    "first_diff_rank_le10": 2,
+    "timed_run_top100_share": 0.9398496240601504,
+    "matches_timed_run": true
+   },
+   "D3/cpu": {
+    "n_queries": 266,
+    "identical_top100_share": 0.981203007518797,
+    "identical_top10_share": 1.0,
+    "n_differing": 5,
+    "first_diff_rank_lowest": 16,
+    "first_diff_rank_median": 29.0,
+    "first_diff_rank_le10": 0,
+    "timed_run_top100_share": 0.981203007518797,
+    "matches_timed_run": true
+   },
+   "D3/mps": {
+    "n_queries": 266,
+    "identical_top100_share": 0.981203007518797,
+    "identical_top10_share": 1.0,
+    "n_differing": 5,
+    "first_diff_rank_lowest": 16,
+    "first_diff_rank_median": 36.0,
+    "first_diff_rank_le10": 0,
+    "timed_run_top100_share": 0.981203007518797,
+    "matches_timed_run": true
+   }
+  }
+ }
+}
